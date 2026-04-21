@@ -1,0 +1,1848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>SuperK – April Super Offers 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red:   #D0021B;
+      --dark:  #111111;
+      --black: #000000;
+      --white: #FFFFFF;
+      --gold:  #C9A84C;
+      --gold2: #F0D080;
+      --grey:  #F5F5F5;
+      --grey2: #EEEEEE;
+      --text:  #222222;
+      --muted: #666666;
+      --border:#E8E8E8;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    button { cursor: pointer; font-family: 'Montserrat', sans-serif; border: none; }
+
+    /* ─── HEADER ─────────────────────────────── */
+    #site-header {
+      position: sticky; top: 0; z-index: 1000;
+      background: var(--white);
+      border-bottom: 3px solid var(--red);
+      box-shadow: 0 2px 16px rgba(0,0,0,.08);
+    }
+    .header-inner {
+      max-width: 1280px; margin: 0 auto;
+      padding: 0 16px;
+      display: flex; align-items: center;
+      justify-content: space-between;
+      height: 64px; gap: 12px;
+    }
+    .logo-wrap { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .site-logo-img {
+      height: 48px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+    /* keep .logo-text in case referenced elsewhere */
+    .logo-text { font-size: 20px; font-weight: 900; color: var(--dark); letter-spacing: 1px; line-height: 1; }
+    .logo-text span { color: var(--red); }
+    .footer-logo-img {
+      height: 52px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+      margin-bottom: 14px;
+    }
+
+    .main-nav { display: flex; gap: 4px; align-items: center; list-style: none; }
+    .main-nav a {
+      color: var(--dark); font-size: 13px; font-weight: 600;
+      padding: 7px 11px; border-radius: 6px;
+      transition: background .2s, color .2s; white-space: nowrap;
+    }
+    .main-nav a:hover, .main-nav a.active { background: var(--red); color: var(--white); }
+
+    .header-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .btn-gold-header {
+      background: linear-gradient(135deg,#C9A84C,#F0D080,#C9A84C);
+      color: var(--black); font-size: 12px; font-weight: 800;
+      padding: 8px 14px; border-radius: 6px;
+      white-space: nowrap; letter-spacing: .4px;
+      transition: transform .15s;
+    }
+    .btn-gold-header:hover { transform: scale(1.04); }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      background: none; padding: 6px;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 2.5px;
+      background: var(--dark); border-radius: 2px;
+      transition: transform .3s, opacity .3s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none; position: fixed;
+      top: 64px; left: 0; right: 0;
+      background: var(--white); z-index: 999;
+      flex-direction: column; padding: 8px 0 20px;
+      border-top: 3px solid var(--red);
+      box-shadow: 0 8px 32px rgba(0,0,0,.12);
+      max-height: calc(100vh - 64px); overflow-y: auto;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      color: var(--dark); font-size: 15px; font-weight: 600;
+      padding: 13px 22px; border-bottom: 1px solid var(--grey2);
+      transition: background .2s, color .2s;
+    }
+    .mobile-menu a:hover { background: var(--red); color: var(--white); }
+    .mobile-menu .mm-gold {
+      background: linear-gradient(135deg,#C9A84C,#F0D080,#C9A84C);
+      color: var(--black); text-align: center; border-radius: 8px;
+      margin: 12px 16px 0; padding: 12px; border-bottom: none; font-weight: 800;
+    }
+
+    /* Ticker */
+    .ticker-bar {
+      background: var(--red); color: var(--white);
+      font-size: 12px; font-weight: 700;
+      padding: 6px 0; overflow: hidden; white-space: nowrap;
+    }
+    .ticker-inner { display: inline-block; animation: ticker 32s linear infinite; }
+    @keyframes ticker { 0% { transform: translateX(100vw); } 100% { transform: translateX(-100%); } }
+    .ticker-inner span { margin: 0 36px; }
+    .ticker-inner span::before { content: "🔥 "; }
+
+    /* ─── HERO ───────────────────────────────── */
+    #hero {
+      background: linear-gradient(135deg, #fff5f5 0%, #ffffff 50%, #fff0f0 100%);
+      position: relative; overflow: hidden;
+      min-height: 480px; display: flex; align-items: center;
+      border-bottom: 1px solid #f0d0d3;
+    }
+    #hero::before {
+      content: ''; position: absolute; inset: 0;
+      background-image:
+        repeating-linear-gradient(45deg, rgba(208,2,27,.03) 0, rgba(208,2,27,.03) 1px, transparent 0, transparent 40%),
+        repeating-linear-gradient(-45deg, rgba(208,2,27,.03) 0, rgba(208,2,27,.03) 1px, transparent 0, transparent 40%);
+      background-size: 28px 28px;
+    }
+    .hero-content {
+      max-width: 1280px; margin: 0 auto;
+      padding: 48px 16px; display: flex;
+      align-items: center; gap: 40px; width: 100%; position: relative;
+    }
+    .hero-left { flex: 1; }
+    .hero-tag {
+      display: inline-block; background: var(--red); color: var(--white);
+      font-size: 11px; font-weight: 800; padding: 5px 14px;
+      border-radius: 20px; letter-spacing: 2px;
+      text-transform: uppercase; margin-bottom: 16px;
+    }
+    .hero-title {
+      font-size: clamp(28px, 4.5vw, 58px); font-weight: 900;
+      color: var(--dark); line-height: 1.1; margin-bottom: 12px;
+    }
+    .hero-title em { color: var(--red); font-style: normal; display: block; }
+    .hero-sub {
+      font-size: 15px; font-weight: 500;
+      color: var(--muted); margin-bottom: 28px; line-height: 1.65;
+    }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--red); color: var(--white);
+      font-size: 14px; font-weight: 800; padding: 13px 26px;
+      border-radius: 8px; letter-spacing: .4px;
+      transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 4px 18px rgba(208,2,27,.35);
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(208,2,27,.45); }
+    .btn-secondary {
+      background: var(--dark); color: var(--white);
+      font-size: 14px; font-weight: 700; padding: 13px 26px;
+      border-radius: 8px; transition: background .2s;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-secondary:hover { background: #333; }
+
+    .hero-right {
+      flex: 1; position: relative;
+      min-height: 300px; display: flex;
+      align-items: center; justify-content: center;
+    }
+    .hero-carousel { position: relative; width: 100%; max-width: 460px; }
+    .hero-slide { display: none; border-radius: 16px; overflow: hidden; box-shadow: 0 16px 48px rgba(0,0,0,.15); background: #fff; }
+    .hero-slide.active { display: block; animation: fadeIn .45s ease; }
+    @keyframes fadeIn { from { opacity:0; transform:scale(.97); } to { opacity:1; transform:scale(1); } }
+    .hero-slide img { width: 100%; height: auto; max-height: 380px; object-fit: contain; border-radius: 16px; display: block; }
+    .hero-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+    .hero-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: rgba(0,0,0,.18); border: none;
+      transition: background .2s, transform .2s;
+    }
+    .hero-dot.active { background: var(--red); transform: scale(1.4); }
+    .hero-nav {
+      position: absolute; top: 46%; transform: translateY(-50%);
+      background: rgba(255,255,255,.85); backdrop-filter: blur(4px);
+      color: var(--dark); border: none; width: 36px; height: 36px;
+      border-radius: 50%; font-size: 18px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,.15); transition: background .2s;
+    }
+    .hero-nav:hover { background: var(--red); color: var(--white); }
+    .hero-nav.prev { left: -16px; }
+    .hero-nav.next { right: -16px; }
+
+    /* Stats */
+    .stats-strip { background: var(--red); padding: 16px 0; }
+    .stats-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0 16px;
+      display: flex; justify-content: space-around;
+      align-items: center; flex-wrap: wrap; gap: 12px;
+    }
+    .stat-item { text-align: center; color: var(--white); }
+    .stat-num { font-size: 26px; font-weight: 900; display: block; }
+    .stat-label { font-size: 10px; font-weight: 700; opacity: .85; letter-spacing: 1px; text-transform: uppercase; }
+    .stat-divider { width: 1px; height: 36px; background: rgba(255,255,255,.3); }
+
+    /* ─── SECTION COMMONS ────────────────────── */
+    section { padding: 56px 0; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+    .section-header { text-align: center; margin-bottom: 36px; }
+    .section-eyebrow {
+      display: inline-block; font-size: 10px; font-weight: 800;
+      letter-spacing: 3px; text-transform: uppercase;
+      color: var(--red); margin-bottom: 8px;
+    }
+    .section-title { font-size: clamp(22px, 3.5vw, 36px); font-weight: 900; color: var(--dark); line-height: 1.2; }
+    .section-title span { color: var(--red); }
+    .section-sub { font-size: 14px; color: var(--muted); margin-top: 8px; font-weight: 500; }
+
+    /* ─── OFFER SCROLL WRAPPER ───────────────── */
+    .scroll-section { position: relative; }
+    .scroll-nav-row {
+      display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 12px;
+    }
+    .scroll-btn {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--white); border: 2px solid var(--border);
+      color: var(--dark); font-size: 18px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s, border-color .2s, color .2s;
+      flex-shrink: 0;
+    }
+    .scroll-btn:hover { background: var(--red); border-color: var(--red); color: var(--white); }
+
+    /* Horizontal scroll track */
+    .h-scroll {
+      display: flex; gap: 16px;
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 2px 14px;
+      scrollbar-width: thin; scrollbar-color: var(--red) #eee;
+    }
+    .h-scroll::-webkit-scrollbar { height: 4px; }
+    .h-scroll::-webkit-scrollbar-track { background: #eee; border-radius: 2px; }
+    .h-scroll::-webkit-scrollbar-thumb { background: var(--red); border-radius: 2px; }
+
+    /* Offer cards */
+    .offer-card {
+      flex: 0 0 200px; scroll-snap-align: start;
+      background: var(--white); border-radius: 14px;
+      overflow: hidden; box-shadow: 0 2px 14px rgba(0,0,0,.08);
+      border: 1px solid var(--border);
+      transition: transform .25s, box-shadow .25s; position: relative;
+    }
+    .offer-card:hover { transform: translateY(-5px); box-shadow: 0 10px 28px rgba(0,0,0,.13); }
+    .offer-card img { width: 100%; height: 190px; object-fit: cover; }
+    .offer-card-body { padding: 12px; }
+    .offer-badge {
+      position: absolute; top: 9px; right: 9px;
+      background: var(--red); color: var(--white);
+      font-size: 9px; font-weight: 800;
+      padding: 3px 8px; border-radius: 20px; letter-spacing: .4px;
+    }
+    .offer-name { font-size: 12px; font-weight: 700; margin-bottom: 6px; line-height: 1.4; }
+    .offer-price-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .offer-price-new { font-size: 17px; font-weight: 900; color: var(--red); }
+    .offer-price-old { font-size: 12px; font-weight: 600; color: var(--muted); text-decoration: line-through; }
+    .btn-add {
+      display: block; text-align: center; margin-top: 9px;
+      background: var(--red); color: var(--white);
+      font-size: 11px; font-weight: 700; padding: 8px;
+      border-radius: 6px; transition: background .2s;
+    }
+    .btn-add:hover { background: #a00015; }
+
+    /* Mobile card sizing */
+    @media (max-width: 480px) {
+      .offer-card { flex: 0 0 160px; }
+      .offer-card img { height: 155px; }
+    }
+
+    /* ─── HOT OFFERS ─────────────────────────── */
+    #hot-offers { background: var(--grey); padding: 48px 0; }
+
+    /* ─── LOCATION SECTION ───────────────────── */
+    #location-section {
+      background: linear-gradient(135deg, #fff5f5 0%, #ffe8ea 60%, #fff5f5 100%);
+      padding: 56px 0; position: relative;
+      border-top: 1px solid #f5c5c8; border-bottom: 1px solid #f5c5c8;
+    }
+    .location-card {
+      background: var(--white);
+      border: 1.5px solid #f0d0d3; border-radius: 20px;
+      padding: 40px 32px; text-align: center;
+      position: relative; max-width: 680px; margin: 0 auto;
+      box-shadow: 0 4px 24px rgba(208,2,27,.08);
+    }
+    .location-icon {
+      width: 68px; height: 68px; background: var(--red);
+      border-radius: 50%; display: flex; align-items: center;
+      justify-content: center; margin: 0 auto 18px; font-size: 30px;
+    }
+    .location-card h2 { font-size: clamp(20px,3vw,28px); font-weight: 900; color: var(--dark); margin-bottom: 10px; }
+    .location-card > p { font-size: 14px; color: var(--muted); margin-bottom: 26px; font-weight: 500; line-height: 1.6; }
+    .location-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-locate {
+      background: var(--red); color: var(--white);
+      font-size: 14px; font-weight: 800; padding: 13px 24px;
+      border-radius: 8px; border: none;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 4px 18px rgba(208,2,27,.35);
+    }
+    .btn-locate:hover { transform: translateY(-2px); }
+    .btn-manual {
+      background: transparent; color: var(--dark);
+      font-size: 14px; font-weight: 700; padding: 13px 24px;
+      border-radius: 8px; border: 2px solid var(--border);
+      transition: border-color .2s;
+    }
+    .btn-manual:hover { border-color: var(--red); color: var(--red); }
+
+    #location-result { display: none; margin-top: 24px; }
+    .nearest-store-card {
+      background: var(--grey); border-radius: 14px;
+      padding: 20px; display: flex; align-items: flex-start;
+      gap: 14px; text-align: left; border: 1px solid var(--border);
+    }
+    .store-icon-box {
+      background: var(--red); color: var(--white);
+      width: 48px; height: 48px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; flex-shrink: 0;
+    }
+    .store-info-name { font-size: 15px; font-weight: 800; color: var(--dark); margin-bottom: 3px; }
+    .store-info-addr { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .store-info-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .store-meta-chip { font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 12px; background: #e8e8e8; color: var(--dark); }
+    .store-meta-chip.open { background: #e8f5e9; color: #2e7d32; }
+    .store-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn-dir { background: var(--red); color: var(--white); font-size: 12px; font-weight: 700; padding: 8px 15px; border-radius: 6px; transition: background .2s; }
+    .btn-dir:hover { background: #a00015; }
+    .btn-call { background: transparent; color: var(--dark); font-size: 12px; font-weight: 700; padding: 8px 15px; border-radius: 6px; border: 1.5px solid var(--border); transition: border-color .2s; }
+    .btn-call:hover { border-color: var(--red); color: var(--red); }
+
+    .manual-search-box { display: none; margin-top: 18px; }
+    .search-input-row { display: flex; gap: 8px; max-width: 460px; margin: 0 auto; }
+    .search-input-row input {
+      flex: 1; padding: 12px 16px; border-radius: 8px;
+      border: 2px solid var(--border); background: var(--white);
+      color: var(--dark); font-family: 'Montserrat', sans-serif;
+      font-size: 14px; font-weight: 500; outline: none;
+      transition: border-color .2s;
+    }
+    .search-input-row input::placeholder { color: #aaa; }
+    .search-input-row input:focus { border-color: var(--red); }
+    .search-input-row button {
+      background: var(--red); color: var(--white);
+      font-size: 13px; font-weight: 700; padding: 12px 18px;
+      border-radius: 8px; border: none; transition: background .2s;
+    }
+    .search-input-row button:hover { background: #a00015; }
+
+    /* ─── APP SECTION ────────────────────────── */
+    #app-section { background: var(--white); }
+    .app-inner { display: flex; align-items: center; gap: 56px; }
+    .app-left { flex: 1; }
+    .app-left h2 { font-size: clamp(22px,3.5vw,40px); font-weight: 900; color: var(--dark); line-height: 1.2; margin-bottom: 12px; }
+    .app-left h2 span { color: var(--red); }
+    .app-left p { font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 24px; font-weight: 500; }
+    .app-features { list-style: none; margin-bottom: 28px; }
+    .app-features li {
+      font-size: 13px; font-weight: 600; padding: 8px 0;
+      display: flex; align-items: center; gap: 10px;
+      border-bottom: 1px dashed #eee;
+    }
+    .app-features li::before {
+      content: '✓'; width: 20px; height: 20px; background: var(--red);
+      color: var(--white); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 800; flex-shrink: 0;
+    }
+    .app-store-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .app-store-btn {
+      display: flex; align-items: center; gap: 10px;
+      background: var(--dark); color: var(--white);
+      padding: 11px 18px; border-radius: 10px;
+      border: 1.5px solid #333; transition: border-color .2s, transform .2s;
+    }
+    .app-store-btn:hover { border-color: var(--red); transform: translateY(-2px); }
+    .app-store-btn .store-icon { font-size: 26px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .app-store-btn .store-text { line-height: 1.3; }
+    .app-store-btn .store-text small { font-size: 9px; font-weight: 600; color: rgba(255,255,255,.6); display: block; }
+    .app-store-btn .store-text strong { font-size: 14px; font-weight: 800; }
+    .app-right { flex: 0 0 360px; display: flex; align-items: center; justify-content: center; }
+    .app-girl-img {
+      width: 100%; max-width: 360px; height: auto;
+      display: block; object-fit: contain;
+    }
+    .app-mini-offer {
+      background: #fff; border-radius: 9px; padding: 9px;
+      margin-bottom: 7px; display: flex; align-items: center; gap: 9px;
+      box-shadow: 0 1px 6px rgba(0,0,0,.07);
+    }
+    .app-mini-offer .am-img {
+      width: 42px; height: 42px; background: #f5f5f5;
+      border-radius: 7px; display: flex; align-items: center;
+      justify-content: center; font-size: 20px;
+    }
+    .app-mini-offer .am-info { flex: 1; }
+    .app-mini-offer .am-name { font-size: 10px; font-weight: 700; }
+    .app-mini-offer .am-price { font-size: 12px; font-weight: 900; color: var(--red); }
+
+    /* ─── MORE OFFERS ────────────────────────── */
+    #more-offers { background: var(--grey); }
+
+    /* ─── GOLD MEMBERSHIP ────────────────────── */
+    #gold-membership {
+      background: linear-gradient(135deg, #fffbef 0%, #fff8e1 50%, #fffbef 100%);
+      padding: 72px 0; position: relative; overflow: hidden;
+      border-top: 1px solid #f0e0b0; border-bottom: 1px solid #f0e0b0;
+    }
+    #gold-membership::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 20% 50%, rgba(201,168,76,.1) 0%, transparent 55%),
+                  radial-gradient(ellipse at 80% 50%, rgba(208,2,27,.06) 0%, transparent 55%);
+    }
+    .gold-inner { display: flex; align-items: center; gap: 56px; position: relative; }
+    .gold-left { flex: 1; }
+    .gold-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+    .gold-title { font-size: clamp(26px,4vw,46px); font-weight: 900; color: var(--dark); line-height: 1.15; margin-bottom: 14px; }
+    .gold-title em {
+      font-style: normal;
+      background: linear-gradient(135deg,#C9A84C,#b8892a);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .gold-desc { font-size: 14px; color: var(--muted); line-height: 1.75; margin-bottom: 28px; font-weight: 500; }
+    .gold-desc strong { color: var(--dark); }
+    .gold-benefits { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 32px; }
+    .gold-benefit {
+      background: rgba(255,255,255,.7); border: 1px solid rgba(201,168,76,.3);
+      border-radius: 12px; padding: 14px;
+      display: flex; align-items: flex-start; gap: 10px;
+      box-shadow: 0 1px 8px rgba(201,168,76,.08);
+    }
+    .gb-icon { font-size: 20px; flex-shrink: 0; margin-top: 1px; }
+    .gb-text strong { display: block; font-size: 12px; font-weight: 800; color: var(--dark); margin-bottom: 2px; }
+    .gb-text span { font-size: 11px; color: var(--muted); font-weight: 500; line-height: 1.4; }
+    .gold-price-row { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 24px; }
+    .gold-price {
+      font-size: 50px; font-weight: 900;
+      background: linear-gradient(135deg,#C9A84C,#b8892a);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1;
+    }
+    .gold-price-meta { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .btn-gold-join {
+      background: linear-gradient(135deg,#C9A84C,#F0D080,#C9A84C);
+      color: var(--black); font-size: 15px; font-weight: 900;
+      padding: 15px 34px; border-radius: 10px; border: none;
+      letter-spacing: .4px; transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 6px 22px rgba(201,168,76,.35);
+    }
+    .btn-gold-join:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(201,168,76,.45); }
+
+    .gold-right { flex: 0 0 420px; }
+    .gold-card-visual { position: relative; max-width: 420px; margin: 0 auto; }
+
+    /* ─── GOLD CARD ANIMATIONS ─── */
+    @keyframes cardFloat {
+      0%,100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-10px) rotate(-1deg); }
+    }
+    @keyframes goldShimmer {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+    @keyframes kGlow {
+      0%,100% { filter: drop-shadow(0 0 8px rgba(201,168,76,.4)); }
+      50% { filter: drop-shadow(0 0 22px rgba(201,168,76,.85)); }
+    }
+    @keyframes cardReveal {
+      0% { opacity: 0; transform: perspective(800px) rotateY(-25deg) translateY(30px); }
+      100% { opacity: 1; transform: perspective(800px) rotateY(0deg) translateY(0); }
+    }
+    @keyframes shimmerSweep {
+      0% { left: -100%; }
+      60%,100% { left: 150%; }
+    }
+    @keyframes textGlow {
+      0%,100% { text-shadow: 0 0 8px rgba(201,168,76,.3); }
+      50% { text-shadow: 0 0 20px rgba(245,217,129,.7), 0 0 40px rgba(201,168,76,.4); }
+    }
+
+    /* ─── GOLD MEMBERSHIP CARD ─── */
+    .gold-card-img {
+      width: 100%; height: auto; display: block;
+      border-radius: 16px;
+      box-shadow: 0 24px 64px rgba(0,0,0,.65), 0 0 0 1px rgba(201,168,76,.3), 0 0 40px rgba(201,168,76,.12);
+      animation: cardReveal .8s cubic-bezier(0.23,1,0.32,1) both, cardFloat 5s ease-in-out 1s infinite;
+      cursor: pointer;
+      transition: box-shadow .3s ease;
+    }
+    .gold-card-img:hover {
+      box-shadow: 0 32px 80px rgba(0,0,0,.7), 0 0 0 1px rgba(201,168,76,.6), 0 0 60px rgba(201,168,76,.25);
+      animation-play-state: paused;
+    }
+    /* Shimmer sweep overlay */
+    .gold-card-img::before {
+      content: ''; position: absolute; top: 0; left: -100%; width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.06), transparent);
+      z-index: 10; pointer-events: none;
+      animation: shimmerSweep 4s ease-in-out 1s infinite;
+    }
+    /* Subtle diagonal texture */
+    .gold-card-img::after {
+      content: ''; position: absolute; inset: 0;
+      background: repeating-linear-gradient(
+        -55deg,
+        transparent, transparent 4px,
+        rgba(255,255,255,.012) 4px, rgba(255,255,255,.012) 5px
+      );
+      pointer-events: none;
+    }
+    .gci-left {
+      flex: 0 0 58%; padding: 18px 16px 18px 22px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      position: relative; z-index: 2;
+    }
+    .gci-brand {
+      display: flex; align-items: center; gap: 10px;
+    }
+    .gci-brand-logo {
+      height: 34px; width: auto; filter: brightness(0) invert(1);
+    }
+    .gci-brand-tagline {
+      font-size: 7.5px; letter-spacing: 1.5px; color: rgba(255,255,255,.55);
+      font-weight: 700; text-transform: uppercase; margin-top: 2px;
+    }
+    .gci-mid { display: flex; flex-direction: column; gap: 4px; }
+    .gci-title {
+      font-size: clamp(18px, 3.5vw, 24px); font-weight: 900; line-height: 1.15;
+      letter-spacing: 5px; text-transform: uppercase;
+      background: linear-gradient(90deg, #e8c96e 0%, #fff8e0 30%, #C9A84C 55%, #F5D981 75%, #b8892a 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      animation: goldShimmer 3s linear infinite, textGlow 3s ease-in-out infinite;
+    }
+    .gci-subtitle {
+      font-size: 7px; letter-spacing: 3px; color: rgba(255,255,255,.38);
+      text-transform: uppercase; font-weight: 700;
+    }
+    .gci-bottom { display: flex; flex-direction: column; gap: 2px; }
+    .gci-quality {
+      font-size: 8.5px; letter-spacing: 2.5px; color: rgba(255,255,255,.45);
+      text-transform: uppercase; font-weight: 700; line-height: 1.7;
+    }
+    .gci-right {
+      flex: 1; display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+      background: #fff8e8;
+    }
+    .gci-k-wrap {
+      position: relative; z-index: 2;
+      animation: kGlow 3s ease-in-out 1.5s infinite;
+    }
+    .gci-k-img {
+      width: clamp(110px, 22vw, 155px); height: auto;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+    /* ─── PERKS BELOW CARD ─── */
+    .gold-card-perks {
+      background: rgba(201,168,76,.07); border: 1px solid rgba(201,168,76,.25);
+      border-radius: 14px; padding: 18px; margin-top: 18px;
+    }
+    .gold-card-perks h4 { font-size: 13px; font-weight: 800; color: #b8892a; margin-bottom: 12px; letter-spacing: .4px; }
+    .perk-row { display: flex; align-items: center; gap: 9px; padding: 7px 0; border-bottom: 1px solid rgba(201,168,76,.12); color: var(--dark); font-size: 12px; font-weight: 600; }
+    .perk-row:last-child { border: none; }
+    .perk-icon-svg { display: flex; align-items: center; flex-shrink: 0; }
+
+    /* ─── STORE LOCATOR ──────────────────────── */
+    #store-locator { background: var(--white); }
+    .locator-search-bar {
+      display: flex; gap: 10px; max-width: 620px; margin: 0 auto 16px; flex-wrap: wrap;
+    }
+    .locator-input-new {
+      flex: 1; min-width: 200px; padding: 14px 18px;
+      border: 2px solid var(--border); border-radius: 12px;
+      font-family: 'Montserrat',sans-serif; font-size: 14px; font-weight: 500;
+      outline: none; transition: border-color .2s; background: var(--white);
+    }
+    .locator-input-new:focus { border-color: var(--red); }
+    .locator-search-btn-new {
+      background: var(--red); color: var(--white); border: none;
+      padding: 14px 22px; border-radius: 12px;
+      font-family: 'Montserrat',sans-serif; font-size: 13px; font-weight: 800;
+      letter-spacing: .5px; white-space: nowrap; transition: background .2s;
+    }
+    .locator-search-btn-new:hover { background: #a00015; }
+    .btn-use-location {
+      background: var(--dark); color: var(--white);
+      font-size: 13px; font-weight: 700; padding: 13px 20px; border-radius: 10px;
+      border: none; display: inline-flex; align-items: center; gap: 8px;
+      transition: background .2s; cursor: pointer;
+    }
+    .btn-use-location:hover { background: var(--red); }
+    .btn-maps-full {
+      background: #1a73e8; color: var(--white);
+      font-size: 13px; font-weight: 800; padding: 13px 20px; border-radius: 10px;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: background .2s; letter-spacing: .3px;
+    }
+    .btn-maps-full:hover { background: #1558b0; }
+    .locator-map-full {
+      width: 100%; border-radius: 18px; overflow: hidden;
+      border: 2px solid var(--border);
+      box-shadow: 0 8px 32px rgba(0,0,0,.10);
+    }
+    .map-iframe-full {
+      width: 100%; height: 480px; border: none; display: block;
+    }
+    @media(max-width:600px) { .map-iframe-full { height: 300px; } }
+
+    /* ─── STORE LIST ─────────────────────────── */
+    .store-results-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin: 28px 0 14px; flex-wrap: wrap; gap: 8px;
+    }
+    .store-results-header h3 { font-size: 15px; font-weight: 800; color: var(--dark); }
+    .store-count-badge {
+      background: var(--red); color: var(--white); font-size: 11px;
+      font-weight: 800; padding: 3px 10px; border-radius: 20px; letter-spacing:.3px;
+    }
+    .store-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+      max-height: 480px; overflow-y: auto;
+      padding-right: 4px;
+    }
+    .store-grid::-webkit-scrollbar { width: 4px; }
+    .store-grid::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+    .store-card-item {
+      background: var(--grey); border-radius: 12px; padding: 14px 16px;
+      border: 2px solid transparent; transition: border-color .2s, background .2s;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .store-card-item:hover { border-color: var(--red); background: #fff5f5; }
+    .store-card-item.active { border-color: var(--red); background: #fff5f5; }
+    .sci-name { font-size: 13px; font-weight: 800; color: var(--dark); line-height: 1.3; }
+    .sci-meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .sci-chip {
+      font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 10px;
+      background: var(--white); border: 1px solid var(--border); color: var(--muted);
+    }
+    .sci-chip.red { background: #fff0f2; border-color: #ffcdd2; color: var(--red); }
+    .sci-actions { display: flex; gap: 8px; margin-top: 4px; }
+    .sci-btn {
+      flex: 1; padding: 7px 10px; border-radius: 8px; font-size: 11px; font-weight: 800;
+      text-align: center; border: none; transition: background .2s, color .2s;
+      letter-spacing: .2px;
+    }
+    .sci-btn.primary { background: var(--red); color: var(--white); }
+    .sci-btn.primary:hover { background: #a00015; }
+    .sci-btn.outline { background: var(--white); color: var(--dark); border: 1.5px solid var(--border); }
+    .sci-btn.outline:hover { border-color: var(--red); color: var(--red); }
+    .store-no-results { text-align: center; padding: 40px 20px; color: var(--muted); font-size: 13px; font-weight: 600; }
+    @media(max-width:600px) { .store-grid { grid-template-columns: 1fr; } }
+
+    /* ─── PRIVATE LABELS ─────────────────────── */
+    #private-labels { background: var(--grey); }
+    .pl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap: 24px; }
+    .pl-card {
+      background: var(--white); border-radius: 16px; padding: 26px;
+      text-align: center; border: 1px solid var(--border);
+      box-shadow: 0 2px 14px rgba(0,0,0,.06);
+      transition: transform .25s, box-shadow .25s;
+    }
+    .pl-card:hover { transform: translateY(-5px); box-shadow: 0 10px 28px rgba(0,0,0,.1); }
+    .pl-logo { width: 76px; height: 76px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; margin: 0 auto 14px; }
+    .pl-name { font-size: 17px; font-weight: 900; color: var(--dark); margin-bottom: 7px; }
+    .pl-desc { font-size: 12px; color: var(--muted); line-height: 1.6; font-weight: 500; margin-bottom: 14px; }
+    .pl-badge { display: inline-block; background: var(--red); color: var(--white); font-size: 10px; font-weight: 800; padding: 4px 12px; border-radius: 20px; letter-spacing: .4px; }
+
+    /* ─── TESTIMONIALS ───────────────────────── */
+    #testimonials { background: var(--white); }
+    .testi-scroll-wrap { position: relative; }
+    .testi-grid {
+      display: flex; gap: 18px; overflow-x: auto;
+      scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+      padding: 4px 2px 14px;
+      scrollbar-width: thin; scrollbar-color: var(--red) #eee;
+    }
+    .testi-grid::-webkit-scrollbar { height: 4px; }
+    .testi-grid::-webkit-scrollbar-track { background: #eee; border-radius: 2px; }
+    .testi-grid::-webkit-scrollbar-thumb { background: var(--red); border-radius: 2px; }
+    .testi-card {
+      flex: 0 0 290px; scroll-snap-align: start;
+      background: var(--grey); border-radius: 16px;
+      padding: 24px; border: 1px solid var(--border);
+      transition: transform .25s;
+    }
+    .testi-card:hover { transform: translateY(-4px); }
+    .testi-quote { font-size: 44px; color: var(--red); font-weight: 900; line-height: .8; margin-bottom: 10px; }
+    .testi-text { font-size: 13px; color: var(--text); line-height: 1.7; font-weight: 500; margin-bottom: 18px; font-style: italic; }
+    .testi-author { display: flex; align-items: center; gap: 11px; }
+    .testi-avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--red); color: var(--white); display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 800; flex-shrink: 0; }
+    .testi-name { font-size: 13px; font-weight: 800; color: var(--dark); }
+    .testi-location { font-size: 11px; color: var(--muted); font-weight: 500; }
+    .testi-stars { color: #f5c518; font-size: 13px; margin-bottom: 3px; }
+
+    /* ─── FOOTER ─────────────────────────────── */
+    footer { background: #f8f8f8; color: var(--dark); padding: 56px 0 0; border-top: 3px solid var(--red); }
+    .footer-inner { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px; padding-bottom: 44px; }
+    .footer-brand .logo-text { font-size: 24px; margin-bottom: 12px; display: block; }
+    .footer-brand p { font-size: 12px; color: var(--muted); line-height: 1.75; margin-bottom: 18px; font-weight: 500; }
+    .social-links { display: flex; gap: 8px; }
+    .social-link {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: var(--grey2); display: flex; align-items: center;
+      justify-content: center; font-size: 16px; border: 1px solid var(--border);
+      transition: background .2s, border-color .2s;
+    }
+    .social-link:hover { background: var(--red); border-color: var(--red); filter: invert(1); }
+    .footer-col h4 { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin-bottom: 14px; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 9px; }
+    .footer-col ul li a { font-size: 12px; color: var(--text); font-weight: 500; transition: color .2s; }
+    .footer-col ul li a:hover { color: var(--red); }
+    .footer-bottom {
+      border-top: 1px solid var(--border); padding: 18px 0;
+      display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 10px;
+    }
+    .footer-bottom p { font-size: 11px; color: var(--muted); font-weight: 500; }
+    .footer-bottom-links { display: flex; gap: 18px; }
+    .footer-bottom-links a { font-size: 11px; color: var(--muted); font-weight: 500; transition: color .2s; }
+    .footer-bottom-links a:hover { color: var(--red); }
+
+    /* ─── POPUP ──────────────────────────────────── */
+    #store-popup-overlay {
+      position: fixed; inset: 0; z-index: 9999;
+      background: rgba(0,0,0,.62);
+      display: flex; align-items: center; justify-content: center;
+      padding: 16px;
+      animation: overlayIn .3s ease;
+    }
+    @keyframes overlayIn { from { opacity:0; } to { opacity:1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    #store-popup-overlay.hide { animation: overlayOut .3s ease forwards; pointer-events:none; }
+    @keyframes overlayOut { from { opacity:1; } to { opacity:0; } }
+
+    .popup-card {
+      background: var(--white); border-radius: 20px;
+      border-top: 5px solid var(--red);
+      padding: 40px 32px 36px;
+      width: 100%; max-width: 460px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+      text-align: center;
+      animation: popIn .35s cubic-bezier(.34,1.56,.64,1);
+      position: relative;
+    }
+    @keyframes popIn { from { opacity:0; transform:scale(.88) translateY(20px); } to { opacity:1; transform:scale(1) translateY(0); } }
+    .popup-close {
+      position: absolute; top: 14px; right: 16px;
+      background: none; border: none; font-size: 22px; color: #aaa; line-height:1;
+      transition: color .2s;
+    }
+    .popup-close:hover { color: var(--red); }
+    .popup-logo { height: 48px; width: auto; margin: 0 auto 16px; display: block; object-fit: contain; }
+    .popup-card h2 { font-size: clamp(22px,5vw,28px); font-weight: 900; color: var(--dark); margin-bottom: 10px; line-height: 1.15; }
+    .popup-card > p { font-size: 13px; color: var(--muted); font-weight: 500; line-height: 1.65; margin-bottom: 22px; }
+    .popup-input {
+      width: 100%; padding: 14px 18px;
+      border: 2px solid var(--border); border-radius: 12px;
+      font-family: 'Montserrat',sans-serif; font-size: 14px; font-weight: 500;
+      outline: none; margin-bottom: 12px; transition: border-color .2s; color: var(--dark);
+    }
+    .popup-input:focus { border-color: var(--red); }
+    .popup-input::placeholder { color: #bbb; }
+    .popup-btn {
+      width: 100%; font-size: 14px; font-weight: 900; padding: 15px;
+      border-radius: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+      transition: background .2s, transform .15s, border-color .2s, color .2s;
+    }
+    .popup-find-btn {
+      background: var(--red); color: var(--white); border: 2px solid var(--red);
+      box-shadow: 0 4px 18px rgba(208,2,27,.3); margin-bottom: 10px;
+    }
+    .popup-find-btn:hover { background: #a00015; border-color: #a00015; transform: translateY(-2px); }
+    .popup-maps-btn {
+      background: var(--white); color: var(--dark); border: 2px solid var(--border);
+    }
+    .popup-maps-btn:hover { border-color: var(--red); color: var(--red); transform: translateY(-2px); }
+    .popup-skip { display: block; margin-top: 14px; font-size: 12px; color: #bbb; font-weight: 600; cursor: pointer; background: none; border: none; text-decoration: underline; transition: color .2s; }
+    .popup-skip:hover { color: var(--red); }
+
+    /* ─── BACK TO TOP ────────────────────────── */
+    #back-to-top {
+      position: fixed; bottom: 24px; right: 20px;
+      width: 46px; height: 46px; background: var(--red); color: var(--white);
+      border-radius: 50%; border: none; font-size: 20px;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 14px rgba(208,2,27,.4);
+      opacity: 0; pointer-events: none;
+      transition: opacity .3s, transform .3s; z-index: 900;
+    }
+    #back-to-top.visible { opacity: 1; pointer-events: all; }
+    #back-to-top:hover { transform: translateY(-3px); }
+
+    /* ─── RESPONSIVE ─────────────────────────── */
+    @media (max-width: 1024px) {
+      .gold-inner { flex-direction: column; }
+      .gold-right { flex: none; width: 100%; max-width: 400px; margin: 0 auto; }
+      .locator-inner { flex-direction: column; }
+      .locator-search { flex: none; width: 100%; }
+      .locator-map { min-height: 320px; }
+      .map-iframe { height: 320px; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+      .app-right { flex: none; width: 100%; max-width: 340px; margin: 0 auto; }
+      .app-inner { flex-direction: column; align-items: center; }
+    }
+
+    @media (max-width: 768px) {
+      .main-nav, .header-right .btn-gold-header { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { flex-direction: column; padding: 32px 16px; gap: 24px; }
+      .hero-right { width: 100%; min-height: auto; }
+      .hero-slide img { max-height: 260px; }
+      .hero-nav.prev { left: -10px; }
+      .hero-nav.next { right: -10px; }
+      .gold-benefits { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; gap: 28px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      section { padding: 40px 0; }
+      .stat-divider { display: none; }
+      .stats-inner { gap: 16px; }
+      .stat-num { font-size: 22px; }
+      .location-card { padding: 28px 18px; }
+      .hero-ctas { flex-direction: column; }
+      .hero-ctas a, .hero-ctas button { width: 100%; text-align: center; justify-content: center; }
+      .app-store-btns { flex-direction: column; }
+      .app-store-btn { justify-content: center; }
+      .testi-card { flex: 0 0 260px; }
+    }
+
+    @media (max-width: 480px) {
+      .header-inner { height: 56px; }
+      .mobile-menu { top: 56px; }
+      .site-logo-img { height: 38px; }
+      .hero-title { font-size: 28px; }
+      .section-title { font-size: 22px; }
+      .gold-price { font-size: 40px; }
+      .pl-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .pl-card { padding: 18px 12px; }
+      .pl-logo { width: 60px; height: 60px; font-size: 24px; }
+      .locator-map { min-height: 260px; }
+      .map-iframe { height: 260px; }
+      .store-list { max-height: 300px; }
+      .nearest-store-card { flex-direction: column; }
+      .search-input-row { flex-direction: column; }
+      .scroll-nav-row { display: none; }
+      .btn-gold-join { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ STORE FINDER POPUP ═══ -->
+<div id="store-popup-overlay">
+  <div class="popup-card">
+    <button class="popup-close" onclick="closePopup()" aria-label="Close">✕</button>
+    <img src="https://pics.superk.in/appofr/2026/common/superk_logo.png" alt="SuperK" class="popup-logo" />
+    <h2 style="font-size:20px;font-weight:900;color:var(--dark);margin-bottom:8px;">Find Your SuperK</h2>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:20px;line-height:1.6;">Enter your city or area to discover the nearest SuperK supermarket on Google Maps.</p>
+    <input type="text" class="popup-input" id="popup-city" placeholder="e.g. Bagepalli, Tirupati, Nellore…" />
+    <button class="popup-btn popup-find-btn" onclick="openMapsFromPopup()"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:6px;"><path d="M10 2C6.7 2 4 4.7 4 8c0 5 6 10 6 10s6-5 6-10c0-3.3-2.7-6-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z" fill="white"/></svg>Find Store</button>
+    <button class="popup-btn popup-maps-btn" onclick="openMapsNewTab()"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:6px;"><rect x="2" y="3" width="16" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 7h16M7 3v4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="13" cy="12" r="2" stroke="currentColor" stroke-width="1.2"/></svg>Show Nearby Stores on Maps</button>
+    <a class="popup-skip" onclick="closePopup()">Skip, explore offers →</a>
+  </div>
+</div>
+
+<!-- ═══ HEADER ═══ -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo-wrap">
+      <img src="https://pics.superk.in/appofr/2026/common/superk_logo.png" alt="SuperK Logo" class="site-logo-img" />
+    </a>
+
+    <ul class="main-nav">
+      <li><a href="#hot-offers" class="active">Offers</a></li>
+      <li><a href="#gold-membership">Gold Membership</a></li>
+      <li><a href="#store-locator">Find Store</a></li>
+      <li><a href="#private-labels">Our Brands</a></li>
+      <li><a href="#app-section">App</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+    </ul>
+
+    <div class="header-right">
+      <a href="#gold-membership" class="btn-gold-header">⭐ Gold Member</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<nav class="mobile-menu" id="mobile-menu">
+  <a href="#hot-offers"      onclick="closeMobileMenu()">🔥 Offers</a>
+  <a href="#gold-membership" onclick="closeMobileMenu()">⭐ Gold Membership</a>
+  <a href="#store-locator"   onclick="closeMobileMenu()">Find Store</a>
+  <a href="#private-labels"  onclick="closeMobileMenu()">🏷️ Our Brands</a>
+  <a href="#app-section"     onclick="closeMobileMenu()">📱 Download App</a>
+  <a href="#testimonials"    onclick="closeMobileMenu()">💬 Reviews</a>
+  <a href="#gold-membership" onclick="closeMobileMenu()" class="mm-gold">⭐ Starting at Just ₹199*</a>
+</nav>
+
+<!-- Ticker -->
+<div class="ticker-bar" aria-label="Current offers">
+  <div class="ticker-inner">
+    <span>SuperK Water 1L – Only ₹15</span>
+    <span>MTR Spices 3×500g – 50% OFF, ₹340</span>
+    <span>Sprite + Thums Up 2.25L – Gold Price ₹85</span>
+    <span>Town Grocer Jaggery 1KG – ₹75</span>
+    <span>Paper Boat 1.2L – 50% OFF</span>
+    <span>Lays + Monster Cricket Combo – ₹99</span>
+    <span>SuperK Toor Dal 1KG – ₹134</span>
+    <span>SuperK Urad Dal 1KG – ₹129</span>
+    <span>Three Mango Mirchi Powder 500g – ₹399</span>
+  </div>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-content container">
+    <div class="hero-left">
+      <div class="hero-tag">🌟 April Super Offers 2026</div>
+      <h1 class="hero-title">
+        Best Savings.<br/>
+        <em>Guaranteed.</em>
+      </h1>
+      <p class="hero-sub">
+        Exclusive deals on groceries, beverages, staples &amp; more —
+        only at your nearest SuperK store. Gold Members save even more!
+      </p>
+      <div class="hero-ctas">
+        <a href="#hot-offers" class="btn-primary"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" style="vertical-align:middle;margin-right:7px;margin-bottom:1px;"><path d="M3 3h2l.4 2M7 13h10l1.4-7H5.4M7 13L5.4 5M7 13a2 2 0 100 4 2 2 0 000-4zm10 0a2 2 0 100 4 2 2 0 000-4z" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>See All Offers</a>
+        <a href="#store-locator" class="btn-secondary"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" style="vertical-align:middle;margin-right:6px;"><path d="M10 2C6.7 2 4 4.7 4 8c0 5 6 10 6 10s6-5 6-10c0-3.3-2.7-6-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z" fill="currentColor"/></svg>Find Nearest Store</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-carousel">
+        <button class="hero-nav prev" id="hero-prev" aria-label="Previous">‹</button>
+        <button class="hero-nav next" id="hero-next" aria-label="Next">›</button>
+        <div class="hero-slide active"><img src="https://pics.superk.in/appofr/2026/apr/v1/Thumsup.png" alt="Sprite + Thums Up – Gold Price ₹85" /></div>
+        <div class="hero-slide"><img src="https://pics.superk.in/appofr/2026/apr/v1/MTR.png"        alt="MTR Spices – 50% OFF" /></div>
+        <div class="hero-slide"><img src="https://pics.superk.in/appofr/2026/apr/v1/Maaza.png"          alt="Maaza / Fizz / Froot – ₹49 each" /></div>
+        <div class="hero-slide"><img src="https://pics.superk.in/appofr/2026/apr/v1/monster.png"    alt="Lays + Monster Cricket Combo ₹99" /></div>
+        <div class="hero-slide"><img src="https://pics.superk.in/appofr/2026/apr/v1/Paper_Boat.png"     alt="Paper Boat – 50% OFF" /></div>
+        <div class="hero-dots">
+          <button class="hero-dot active" data-slide="0"></button>
+          <button class="hero-dot" data-slide="1"></button>
+          <button class="hero-dot" data-slide="2"></button>
+          <button class="hero-dot" data-slide="3"></button>
+          <button class="hero-dot" data-slide="4"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-item"><span class="stat-num">150+</span><span class="stat-label">Stores</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">10L+</span><span class="stat-label">Customers</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">5000+</span><span class="stat-label">Products</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">100+</span><span class="stat-label">Towns</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">Best</span><span class="stat-label">Savings Guaranteed</span></div>
+  </div>
+</div>
+
+<!-- ═══ HOT OFFERS ═══ -->
+<section id="hot-offers">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Deals This Month</span>
+      <h2 class="section-title">🔥 Hot <span>Offers</span> This Month</h2>
+      <p class="section-sub">Swipe to explore — incredible savings across all categories!</p>
+    </div>
+    <div class="scroll-section">
+      <div class="scroll-nav-row">
+        <button class="scroll-btn" onclick="scrollRow('hot-row',-1)" aria-label="Scroll left">‹</button>
+        <button class="scroll-btn" onclick="scrollRow('hot-row', 1)" aria-label="Scroll right">›</button>
+      </div>
+      <div class="h-scroll" id="hot-row">
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Thumsup.png" alt="Sprite + Thums Up" />
+          <span class="offer-badge">GOLD DEAL</span>
+          <div class="offer-card-body">
+            <p class="offer-name">Sprite + Thums Up 2.25L (Buy 2)</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">₹75</span>
+              <span class="offer-price-old">₹100</span>
+            </div>
+            <p style="font-size:10px;color:var(--red);font-weight:700;margin-top:3px;">Gold Members: ₹85 both</p>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/MTR.png" alt="MTR Spices" />
+          <span class="offer-badge">50% OFF</span>
+          <div class="offer-card-body">
+            <p class="offer-name">MTR Spices Combo (3 × 500g)</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">₹340</span>
+              <span class="offer-price-old">₹680</span>
+            </div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Maaza.png" alt="Maaza Fizz Froot" />
+          <span class="offer-badge">HOT DEAL</span>
+          <div class="offer-card-body">
+            <p class="offer-name">Maaza / Fizz / Froot (1L–1.75L)</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">₹49</span>
+              <span class="offer-price-old">₹85</span>
+            </div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Bellam.png" alt="Town Grocer Jaggery" />
+          <span class="offer-badge">SAVE ₹35</span>
+          <div class="offer-card-body">
+            <p class="offer-name">Town Grocer Jaggery Balls 1KG</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">₹75</span>
+              <span class="offer-price-old">₹110</span>
+            </div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Water.png" alt="SuperK Water" />
+          <span class="offer-badge">OWN BRAND</span>
+          <div class="offer-card-body">
+            <p class="offer-name">SuperK Water Bottle 1L</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">₹15</span>
+            </div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/monster.png" alt="Lays Monster Combo" />
+          <span class="offer-badge">CRICKET SPECIAL</span>
+          <div class="offer-card-body">
+            <p class="offer-name">Lays C&amp;O 52g + Monster 350ml</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">₹99</span>
+              <span class="offer-price-old">₹130+</span>
+            </div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Paper_Boat.png" alt="Paper Boat" />
+          <span class="offer-badge">50% OFF</span>
+          <div class="offer-card-body">
+            <p class="offer-name">Paper Boat Swing 1.2L</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">50% OFF</span>
+            </div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Bindu.png" alt="Bindu Soda" />
+          <span class="offer-badge">SAVE ₹10</span>
+          <div class="offer-card-body">
+            <p class="offer-name">Bindu Jeera Masala Soda 2L</p>
+            <div class="offer-price-row">
+              <span class="offer-price-new">₹85</span>
+              <span class="offer-price-old">₹95</span>
+            </div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STORE LOCATOR ═══ -->
+<section id="store-locator">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Find Us Near You</span>
+      <h2 class="section-title"><svg viewBox="0 0 20 20" width="22" height="22" fill="none" style="vertical-align:middle;margin-right:6px;margin-bottom:3px;"><path d="M10 2C6.7 2 4 4.7 4 8c0 5 6 10 6 10s6-5 6-10c0-3.3-2.7-6-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z" fill="#D0021B"/></svg>Find Your Nearest <span>SuperK Store</span></h2>
+      <p class="section-sub">Over 150 SuperK stores across Andhra Pradesh— always one near you.</p>
+    </div>
+
+    <!-- Search bar + CTA -->
+    <div class="locator-search-bar">
+      <input type="text" id="locator-city" class="locator-input-new" placeholder="Enter your city or area (e.g. Tirupati, Nellore…)" />
+      <button class="locator-search-btn-new" onclick="openMapsWithCity()"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:5px;"><circle cx="8.5" cy="8.5" r="5.5" stroke="white" stroke-width="2"/><path d="M13 13l3 3" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>Find Store</button>
+    </div>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px;">
+      <button class="btn-use-location" onclick="locateUserMaps()"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:5px;"><circle cx="10" cy="10" r="3" fill="white"/><circle cx="10" cy="10" r="7" stroke="white" stroke-width="1.5" stroke-dasharray="3 2"/><line x1="10" y1="1" x2="10" y2="4" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="16" x2="10" y2="19" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="10" x2="4" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="16" y1="10" x2="19" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>Use My Current Location</button>
+      <a class="btn-maps-full" href="https://www.google.com/maps/search/superk+supermarket+near+me/@12.8903811,77.6421572,3112m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MDQxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:5px;"><rect x="2" y="3" width="16" height="13" rx="2" stroke="white" stroke-width="1.5"/><path d="M2 7h16M7 3v4" stroke="white" stroke-width="1.5" stroke-linecap="round"/><circle cx="13" cy="12" r="2" stroke="white" stroke-width="1.2"/></svg>View All Stores on Google Maps</a>
+    </div>
+
+    <!-- Google Maps embed showing SuperK stores -->
+    <div class="locator-map-full" style="position:relative;">
+      <div id="map-loading" style="display:none;position:absolute;inset:0;background:rgba(255,255,255,.85);z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;gap:12px;">
+        <div style="width:40px;height:40px;border:4px solid var(--border);border-top-color:var(--red);border-radius:50%;animation:spin .8s linear infinite;"></div>
+        <p style="font-size:13px;font-weight:700;color:var(--muted);">Loading SuperK stores…</p>
+      </div>
+      <iframe
+        id="locator-iframe"
+        class="map-iframe-full"
+        src="https://maps.google.com/maps?q=superk+supermarket+andhra+pradesh+telangana&output=embed&hl=en&z=7"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px;">Can't see the map? <a href="https://www.google.com/maps/search/superk+supermarket+near+me" target="_blank" style="color:var(--red);font-weight:700;text-decoration:underline;">Open on Google Maps →</a></p>
+    <!-- Store list -->
+    <div class="store-results-header">
+      <h3>All SuperK Stores</h3>
+      <span class="store-count-badge" id="store-count-badge">Loading…</span>
+    </div>
+    <div class="store-grid" id="store-grid"></div>
+  </div>
+</section>
+
+
+<!-- ═══ MORE OFFERS ═══ -->
+<section id="more-offers">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">More <span>Savings</span> Await</h2>
+      <p class="section-sub">Swipe to discover more deals on staples, snacks &amp; beverages.</p>
+    </div>
+    <div class="scroll-section">
+      <div class="scroll-nav-row">
+        <button class="scroll-btn" onclick="scrollRow('more-row',-1)" aria-label="Scroll left">‹</button>
+        <button class="scroll-btn" onclick="scrollRow('more-row', 1)" aria-label="Scroll right">›</button>
+      </div>
+      <div class="h-scroll" id="more-row">
+
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Peanut.png" alt="Town Grocer Peanuts" />
+        
+          <div class="offer-card-body">
+            <p class="offer-name">Town Grocer Raw Peanuts 1KG</p>
+            <div class="offer-price-row"><span class="offer-price-new">₹185</span><span class="offer-price-old">₹240</span></div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/urad.png" alt="SuperK Urad Dal" />
+          
+          <div class="offer-card-body">
+            <p class="offer-name">SuperK Urad Dal (Whole) 1KG</p>
+            <div class="offer-price-row"><span class="offer-price-new">₹129</span></div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Kandhi_Bedalu.png" alt="SuperK Toor Dal" />
+         
+          <div class="offer-card-body">
+            <p class="offer-name">SuperK Toor Dal 1KG</p>
+            <div class="offer-price-row"><span class="offer-price-new">₹134</span></div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Mirchi_Powder.png" alt="Mirchi Powder" />
+         
+          <div class="offer-card-body">
+            <p class="offer-name">Tree Mango Mirchi Powder</p>
+            <div class="offer-price-row"><span class="offer-price-new">₹399</span></div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+<div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Dermi_cool.png" alt="Town Grocer Peanuts" />
+          
+          <div class="offer-card-body">
+            <p class="offer-name">Dermi Cool Powder</p>
+            <div class="offer-price-row"><span class="offer-price-new">₹129</span><span class="offer-price-old">₹159</span></div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+<div class="offer-card">
+          <img src="https://pics.superk.in/appofr/2026/apr/v1/Toothpaste.png" alt="Sensodyne Dabur Red Combo" />
+          
+          <div class="offer-card-body">
+            <p class="offer-name">Sensodyne Dabur Red Combo</p>
+            <div class="offer-price-row"><span class="offer-price-new">₹235</span><span class="offer-price-old">₹328</span></div>
+            <a href="#store-locator" class="btn-add">Get This Deal</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ GOLD MEMBERSHIP ═══ -->
+<section id="gold-membership">
+  <div class="container">
+    <div class="gold-inner">
+      <div class="gold-left">
+        <p class="gold-eyebrow">⭐ Exclusive Membership</p>
+        <h2 class="gold-title">SuperK<br/><em>Gold Membership</em><br/>Worth Every Rupee</h2>
+        <p class="gold-desc">
+          The SuperK Gold Membership is designed for smart shoppers who want the
+          <strong>best prices every single visit</strong>. As a Gold Member, you unlock an exclusive tier of
+          savings, rewards and privileges across all 150+ SuperK stores in Andhra Pradesh.
+          Whether you shop daily for groceries or make big weekly hauls, your Gold Card pays for itself —
+          often in the very first visit.
+        </p>
+        <div class="gold-benefits">
+          <div class="gold-benefit"><div class="gb-icon">₹</div><div class="gb-text"><strong>ప్రతి బిల్ పై 10% అదనపు సేవింగ్స్</strong><span>మీరు SuperK లో బిల్ చేసిన ప్రతి సారి, గోల్డ్ మెంబెర్ గా మీకు 10% అదనపు సేవింగ్స్ అందుతాయి. ఇది నేరుగా మీ bill మీద apply అవుతుంది — ఎలాంటి minimum purchase లేకుండా!</span></div></div>
+          <div class="gold-benefit"><div class="gb-icon">🎁</div><div class="gb-text"><strong>బడ్జెట్ కి అనుకూలమైన ప్లాన్స్!</strong><span>ఏ ప్లాన్ ఉన్నా ప్రతి బిల్ కి 10% extra cashback మీ SuperK wallet లో జమ అవుతుంది. అందరు ఒకేలా షాపింగ్ చెయ్యరు! మీకు సులువైన ప్లాన్ ఎంపిక చేస్కుని అన్నిటికన్నా ఎక్కువ సేవింగ్స్ చేసుకునే అవకాశం మీ చేతుల్లో! ప్లాన్లు నుంచి వరుకు! నెలల నుంచి సంవత్సరం వరుకు!
+
+💰 ఎంత ఎక్కువ షాపింగ్ చేస్తే, అంత లాభం. మీ షాపింగ్ అవసరాన్ని బట్టి మీకు అనుకూలం గా ఉండే మెంబర్షిప్ ప్లాన్ ఎంచుకోండి!</span></div></div>
+          <div class="gold-benefit"><div class="gb-icon">🏪</div><div class="gb-text"><strong>చిన్న పెట్టుబడి → పెద్ద లాభం</strong><span>Gold Membership కేవలం ₹199 నుంచే ప్రారంభం strong>. మీకు తగిన ప్లాన్ తీస్కుని షాపింగ్ చేస్తే ఒకే సంవత్సరం లో మీ నెలసరి షాపింగ్ పై ₹6000+ వరకు ఉవరుకు సేవింగ్స్ పొందొచ్చు .</span></div></div>
+          <div class="gold-benefit"><div class="gb-icon">📱</div><div class="gb-text"><strong>ప్రత్యేక డిస్కౌంట్స్</strong><span>SuperK గోల్డ్ మెంబెర్స్ కి exclusive member-only discounts ఉంటాయి — రెగ్యులర్ కస్టమర్స్ కి అందని స్పెషల్ ఆఫర్స్ మీకు మాత్రమే అందుతాయి.</span></div></div>
+          <div class="gold-benefit"><div class="gb-icon">🎉</div><div class="gb-text"><strong>ఎక్కడ దొరకని ప్రొడక్ట్స్ మీకు అందుబాటులో</strong><span>SuperK గోల్డ్ మెంబెర్స్ కి exclusive products అందుబాటులో ఉంటాయి — బయట మార్కెట్ లో ఎక్కడా దొరకని, ప్రత్యేకంగా సేకరించిన నాణ్యమైన ప్రొడక్ట్స్ మీ కోసం.</span></div></div>
+          <div class="gold-benefit"><div class="gb-icon">📣</div><div class="gb-text"><strong>మెంబర్షిప్ ని రిఫర్ చేస్తే ఊహించని రివార్డ్స్</strong><span>మీ బందు మిత్రులను గోల్డ్ మెంబర్షిప్ కి పరిచయం (రెఫెర్) చేయండి — ప్రతి successful referral కి మీకు స్పెషల్ రివార్డ్స్ మరియు బహుమతులు అలభిస్తాయి.</span></div></div>
+          <div class="gold-benefit"><div class="gb-icon">🛒</div><div class="gb-text"><strong>మెంబర్స్ కి బహుమతులు</strong><span>పండగలు, వార్షికోత్సవాలు వంటి సందర్భాల్లో SuperK గోల్డ్ మెంబెర్స్ కి surprise gifts & hampers అందుతాయి. షాపింగ్ చేసే కొద్దీ మరిన్ని గిఫ్టులు పొందగలరు.</span></div></div>
+          <div class="gold-benefit"><div class="gb-icon">🔄</div><div class="gb-text"><strong>ప్రతి మెంబర్ కి ప్రత్యేక లాభాలు</strong><span>ప్రతి గోల్డ్ మెంబెర్ కి తన పాత కొనుగోళ్ళకు అనుకూలం గా ప్రత్యేక ఆఫర్లు రూపొందించబడుతాయి. మీ షాపింగ్ బట్టి customised offers మీ ఫోన్ నెంబర్ కు వర్తిస్తాయి. SuperK యాప్ లో అయినా, స్టోర్ లో అయినా.. మీ ఫోన్ నెంబర్ ఏ మీ మెంబర్షిప్ కార్డు.</span></div></div>
+        </div>
+        <div class="gold-price-row">
+          <div>
+            <div class="gold-price">Starting at Just ₹199*</div>
+            <div class="gold-price-meta">Valid at all 150+ SuperK stores</div>
+          </div>
+        </div>
+        <button class="btn-gold-join" onclick="document.getElementById('store-locator').scrollIntoView({behavior:'smooth'})">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" style="vertical-align:middle;margin-right:7px;margin-bottom:2px;"><path d="M10 2l1.8 5.5H18l-4.9 3.6 1.9 5.5L10 13l-5 3.6 1.9-5.5L2 7.5h6.2L10 2z" fill="currentColor"/></svg>Start your savings today!</svg>
+        </button>
+      </div>
+
+      <div class="gold-right">
+        <div class="gold-card-visual">
+          <img src="https://pics.superk.in/appofr/2026/common/memebrship_card.png" alt="SuperK Gold Membership Card" class="gold-card-img" />
+          <div class="gold-card-perks">
+            <h4>✦ Your Gold Privileges</h4>
+            <div class="perk-row"><span class="perk-icon-svg"><svg viewBox="0 0 20 20" width="16" height="16" fill="none"></svg></span> 🏷️ ప్రతి బిల్ పై 10% వరకు క్యాష్‌బ్యాక్</div>
+            <div class="perk-row"><span class="perk-icon-svg"><svg viewBox="0 0 20 20" width="16" height="16" fill="none"></svg></span>🔥 స్పెషల్ డిస్కౌంట్స్</div>
+            <div class="perk-row"><span class="perk-icon-svg"><svg viewBox="0 0 20 20" width="16" height="16" fill="none"></svg></span>💎 ఎక్కడ దొరకని ప్రొడక్ట్స్ మీకు అందుబాటులో</div>
+            <div class="perk-row"><span class="perk-icon-svg"><svg viewBox="0 0 20 20" width="16" height="16" fill="none"></svg></span>🤝 మెంబర్షిప్ ని రిఫర్ చేస్తే స్పెషల్ రివార్డ్స్</div>
+            <div class="perk-row"><span class="perk-icon-svg"><svg viewBox="0 0 20 20" width="16" height="16" fill="none"></svg></span>🎁 మెంబర్స్ కి బహుమతులు</div>
+            <div class="perk-row"><span class="perk-icon-svg"><svg viewBox="0 0 20 20" width="16" height="16" fill="none"></svg></span>👑 ప్రతి మెంబర్ కి ప్రత్యేక లాభాలు</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ═══ APP SECTION ═══ -->
+<section id="app-section">
+  <div class="container">
+    <div class="app-inner">
+      <div class="app-left">
+        <span class="section-eyebrow">SuperK Mobile App</span>
+        <h2>Shop Smarter with<br/>the <span>SuperK App</span></h2>
+        <p>Download the SuperK app for exclusive offers, Gold Membership tracking, nearest store finder and instant deal notifications — all from your phone.</p>
+        <ul class="app-features">
+          <li>యాప్‌లో ప్రత్యేక ఆఫర్లు & ఫ్లాష్ డీల్స్ పొందండి.</li>
+          <li>గోల్డ్ పాయింట్లు & రివార్డ్స్ ట్రాక్ చేయండి.</li>
+          <li>డిజిటల్ గోల్డ్ కార్డ్ ఉపయోగించండి.</li>
+          <li>దగ్గర స్టోర్‌ను లైవ్ దిశలతో కనుగొనండి.</li>
+          <li>కొత్త డీల్స్ నోటిఫికేషన్లు పొందండి.</li>
+          <li>బిల్ హిస్టరీ & చెల్లింపులు ట్రాక్ చేయండి.</li>
+        </ul>
+        <div class="app-store-btns">
+          <a href="https://rb.gy/ldrltu" target="_blank" rel="noopener" class="app-store-btn">
+            <span class="store-icon">
+              <!-- Google Play logo -->
+              <svg viewBox="0 0 24 24" width="30" height="30" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#EA4335" d="M3.18 23.76A1.93 1.93 0 012 22V2A1.93 1.93 0 013.18.24L14.1 11.16z"/>
+                <path fill="#FBBC04" d="M17.96 15.02l-3.86-3.86L3.18.24A2 2 0 014.84.55l13.12 7.58z"/>
+                <path fill="#34A853" d="M17.96 8.98L4.84 16.56a2 2 0 01-1.66.31L14.1 7.84z"/>
+                <path fill="#4285F4" d="M22 12a2 2 0 01-1.04 1.75l-3 1.27-3.86-3.86 3.86-3.86 3 1.27A2 2 0 0122 12z"/>
+              </svg>
+            </span>
+            <div class="store-text"><small>Get it on</small><strong>Google Play</strong></div>
+          </a>
+          <a href="https://rb.gy/ldrltu" target="_blank" rel="noopener" class="app-store-btn">
+            <span class="store-icon">
+              <!-- Apple App Store logo -->
+              <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg" fill="white">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+              </svg>
+            </span>
+            <div class="store-text"><small>Download on the</small><strong>App Store</strong></div>
+          </a>
+        </div>
+      </div>
+      <div class="app-right">
+        <img src="https://pics.superk.in/appofr/2026/common/appphone.jpeg" alt="SuperK App" class="app-girl-img" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Customer Love</span>
+      <h2 class="section-title">What Our <span>Customers</span> Say</h2>
+      <p class="section-sub">Millions of happy families across AP. Trust SuperK every day.</p>
+    </div>
+    <div class="testi-scroll-wrap">
+      <div class="scroll-nav-row">
+        <button class="scroll-btn" onclick="scrollRow('testi-row',-1)" aria-label="Scroll left">‹</button>
+        <button class="scroll-btn" onclick="scrollRow('testi-row', 1)" aria-label="Scroll right">›</button>
+      </div>
+      <div class="testi-grid" id="testi-row">
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">సూపర్‌K గోల్డ్ మెంబర్‌షిప్ మా కుటుంబానికి చాలా ఉపయోగంగా ఉంది. నెలకు ₹300–400 వరకు పొదుపు అవుతోంది. ప్రయారిటీ బిల్లింగ్ వల్ల సమయం కూడా చాలా ఆదా అవుతోంది!</p>
+          <div class="testi-author"><div class="testi-avatar">ప</div><div><div class="testi-stars">★★★★★</div><div class="testi-name">ప్రవల్లిక రెడ్డి</div><div class="testi-location">నెల్లూరు</div></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">సూపర్‌K బ్రాండ్ పప్పు చాలా శుభ్రంగా, తాజాగా ఉంటుంది. మార్కెట్‌లో దొరికే దానికంటే చాలా తక్కువ ధరకు మంచి నాణ్యత. MTR స్పైసెస్ ఆఫర్‌లో ₹340 ఆదా చేశాను!</p>
+          <div class="testi-author"><div class="testi-avatar">సు</div><div><div class="testi-stars">★★★★★</div><div class="testi-name">సురేష్ కుమార్</div><div class="testi-location">తిరుపతి</div></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">క్రికెట్ మ్యాచ్ అయినప్పుడు మేమంతా సూపర్‌K కి వెళతాం. Lays + Monster కాంబో డీల్ అద్భుతంగా ఉంటుంది! దగ్గర్లో ఉన్న స్టోర్ ఎప్పుడూ శుభ్రంగా, స్టాక్ నిండుగా ఉంటుంది.</p>
+          <div class="testi-author"><div class="testi-avatar">ర</div><div><div class="testi-stars">★★★★★</div><div class="testi-name">రాజేశ్ నాయుడు</div><div class="testi-location">కడప</div></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">3 సంవత్సరాలుగా సూపర్‌K లో షాపింగ్ చేస్తున్నాను. Town Grocer బెల్లం చాలా మంచి నాణ్యత. యాప్ వాడటం చాలా సులభంగా ఉంటుంది. గోల్డ్ కార్డ్ అన్ని విధాలుగా లాభదాయకంగా ఉంది!</p>
+          <div class="testi-author"><div class="testi-avatar">లా</div><div><div class="testi-stars">★★★★★</div><div class="testi-name">లక్ష్మీదేవి</div><div class="testi-location">అనంతపురము</div></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">సూపర్‌K వాటర్ 1L కి ₹15 మాత్రమే — మా ఆఫీస్‌కి రోజువారీ అవసరం అయింది. రుచి బావుంటుంది, నాణ్యత బాగుంది. గోల్డ్ కార్డ్ పాయింట్లు అదనంగా బోనస్!</p>
+          <div class="testi-author"><div class="testi-avatar">వె</div><div><div class="testi-stars">★★★★★</div><div class="testi-name">వెంకట రావు</div><div class="testi-location">రాజంపేట</div></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">ఏప్రిల్ ఆఫర్లు అద్భుతంగా ఉన్నాయి! MTR స్పైసెస్, Paper Boat, Maaza అన్నీ ఒకే విజిట్‌లో కొన్నాను. ఒక్క బిల్లుపై ₹600 ఆదా చేశాను. సూపర్‌K నిజంగా అత్యుత్తమ ఆఫర్లు ఇస్తుంది!</p>
+          <div class="testi-author"><div class="testi-avatar">మ</div><div><div class="testi-stars">★★★★★</div><div class="testi-name">మాధవి రావు</div><div class="testi-location">మదనపల్లె</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="https://pics.superk.in/appofr/2026/common/superk_logo.png" alt="SuperK Logo" class="footer-logo-img" />
+        <p>SuperK is Andhra Pradesh's most trusted neighbourhood supermarket chain — delivering best prices, premium quality, and a world-class shopping experience to over 10 lakh happy families.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hot-offers">April Offers</a></li>
+          <li><a href="#gold-membership">Gold Membership</a></li>
+          <li><a href="#store-locator">Find a Store</a></li>
+          <li><a href="#private-labels">Our Brands</a></li>
+          <li><a href="#app-section">Download App</a></li>
+          <li><a href="#testimonials">Customer Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a href="tel:9403890185">Customer Support: 9403890185</a></li>
+          <li><a href="tel:8712479828">Franchise Enquiry: 8712479828</a></li>
+          <li><a href="mailto:support@superk.in">support@superk.in</a></li>
+          <li><a href="https://superk.in" target="_blank">🌐 superk.in</a></li>
+          <li><a href="#store-locator">150+ Stores in AP</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SuperK. All rights reserved. | Best Quality · Best Price · Always.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+
+<!-- ═══ SCRIPTS ═══ -->
+<script>
+/* ── Real Store Data ────────────────────────────── */
+const STORES = [
+  {id:1,name:'Lakshmi Balaji Supermarket B Mattam',town:'B. Matam',dist:'YSR',pin:'516502',region:'Rayalaseema',maps:'https://maps.app.goo.gl/D1YLaVPEvsosWHRk6',lat:14.8195978,lng:78.8772093},
+  {id:2,name:'SLV Supermarket Chinnagottigallu',town:'Chinnagottigallu',dist:'Tirupati',pin:'517193',region:'Rayalaseema',maps:'https://maps.app.goo.gl/nS3LdxZMdBH5JtWJ6',lat:13.65074,lng:79.08739},
+  {id:3,name:'Sri Lakshmi Vignesh Supermarket Rayachoty',town:'Rayachoti',dist:'Annamayya',pin:'516269',region:'Rayalaseema',maps:'https://maps.app.goo.gl/rSGsiNVzkiSMtpm16',lat:14.074266,lng:78.753744},
+  {id:4,name:'Baba Supermarket',town:'Vemula',dist:'YSR',pin:'516349',region:'Rayalaseema',maps:'https://goo.gl/maps/V2uVnqWmYB3zkcKW8',lat:14.37137451,lng:78.32301428},
+  {id:5,name:'Bharath Supermarket Komarolu',town:'Komarolu',dist:'Prakasham',pin:'523373',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/hqz1ch2Cd91KqtXD8',lat:15.267659,lng:79.001124},
+  {id:6,name:'RRR Supermarket',town:'Dhone',dist:'Nandyal',pin:'518222',region:'Rayalaseema',maps:'https://goo.gl/maps/aovMJu1wX1yeeWDh7',lat:15.40063324,lng:77.86661748},
+  {id:7,name:'The Big Supermarket Kunta',town:'Velugodu',dist:'Nandyal',pin:'523330',region:'Rayalaseema',maps:'https://maps.app.goo.gl/Af3NbNup55gRhEWZ6',lat:15.1833595,lng:78.3562087},
+  {id:8,name:'Sree Lakshmi Narasimha Agencies Kadapa',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://goo.gl/maps/u5W3E7sp9XRXHbBEA',lat:14.4821828,lng:78.7830147},
+  {id:9,name:'Gurudattha Supermarket Kowthalam',town:'Kowthalam',dist:'Kurnool',pin:'518344',region:'Rayalaseema',maps:'https://goo.gl/maps/YcSA99CZCRVAkfRC7',lat:15.77743159,lng:77.13880011},
+  {id:10,name:'B Mart Gadivemula',town:'Gadivemula',dist:'Nandyal',pin:'518508',region:'Rayalaseema',maps:'https://maps.app.goo.gl/LqxofzmSdY1oe5Co8',lat:15.67896,lng:78.42463},
+  {id:11,name:'Aslesha Supermarket Nagulaguttapalli',town:'Nagulaguttapalli',dist:'Annamayya',pin:'516259',region:'Rayalaseema',maps:'https://maps.app.goo.gl/wXkhxfNHyeo8PYHv6',lat:14.22288619,lng:78.5391043},
+  {id:12,name:'MM Supermarket Vempalli',town:'Vempalli',dist:'YSR',pin:'516329',region:'Rayalaseema',maps:'https://maps.app.goo.gl/Jcr9a5EwY9wUt1it8',lat:14.3565729,lng:78.4581575},
+  {id:13,name:'Gold Supermarket HN Puram Nellore',town:'Nellore',dist:'SPS Nellore',pin:'524003',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/sL24oPYVxfaYRUDX7',lat:14.434507,lng:79.992819},
+  {id:14,name:'VSR Mart Rompicherla',town:'Rompicherla',dist:'Chittoor',pin:'517192',region:'Rayalaseema',maps:'https://goo.gl/maps/zeiFrPxjeLsmUwef9',lat:13.67031493,lng:79.0496687},
+  {id:15,name:'Satesh Enterprises Madhavaram',town:'Madhavaram',dist:'YSR',pin:'516247',region:'Rayalaseema',maps:'https://maps.app.goo.gl/xJap74rgNf6ftaTP8',lat:14.4115473,lng:78.9764733},
+  {id:16,name:'Sidhout Onestop Supermarket Siddhavatam',town:'Siddavatam',dist:'YSR',pin:'516237',region:'Rayalaseema',maps:'https://maps.app.goo.gl/E6Wfdg2gkiADXPgXA',lat:14.468396,lng:78.961578},
+  {id:17,name:'MVR Mart Angallu',town:'Angallu',dist:'Annamayya',pin:'517326',region:'Rayalaseema',maps:'https://goo.gl/maps/EsAaKwocXt3jLWLZ9',lat:13.62711802,lng:78.48581472},
+  {id:18,name:'Gold Supermarket BPCL Yerraguntla',town:'Yerraguntla',dist:'YSR',pin:'516289',region:'Rayalaseema',maps:'https://maps.app.goo.gl/cNBHnKgUzxkGmcCk9',lat:14.607169,lng:78.590612},
+  {id:19,name:'KVR Supermarket',town:'Rayachoti',dist:'Annamayya',pin:'516269',region:'Rayalaseema',maps:'https://goo.gl/maps/osJZg44gor2eBebB9',lat:14.04741227,lng:78.74964738},
+  {id:20,name:'Madeena Supermarket',town:'Kalicherla',dist:'Annamayya',pin:'517297',region:'Rayalaseema',maps:'https://goo.gl/maps/AfEXRbgJdLHei1Yc8',lat:13.88581784,lng:78.54156317},
+  {id:21,name:'Suriya Supermarket Vempalli',town:'Vempalli',dist:'YSR',pin:'516329',region:'Rayalaseema',maps:'https://maps.app.goo.gl/CUfDNb9T9Fqb3EJ98',lat:14.3696154,lng:78.4563133},
+  {id:22,name:'SS Supermarket Gajulapalle',town:'Gajulapalle',dist:'Nandyal',pin:'518583',region:'Rayalaseema',maps:'https://maps.app.goo.gl/PjKiqNdVcPvdA7iL7',lat:15.399204,lng:78.6178321},
+  {id:23,name:'Babu Supermarket B Kothakota',town:'B.Kothakota',dist:'Annamayya',pin:'517370',region:'Rayalaseema',maps:'https://maps.app.goo.gl/Ha3vhkczCucrLXF97',lat:13.656363,lng:78.2619001},
+  {id:24,name:'Sri Lakshmi Narasimha Enterprises Rajampet',town:'Rajampet',dist:'Annamayya',pin:'516115',region:'Rayalaseema',maps:'https://goo.gl/maps/p2LXpAiC3qwJ2wtQA',lat:14.19648198,lng:79.1555836},
+  {id:25,name:'Gold Supermarket BPCL Puttur',town:'Puttur',dist:'Tirupati',pin:'517583',region:'Rayalaseema',maps:'https://maps.app.goo.gl/yRJbtmjUB4Ma7Xjy6',lat:13.458836,lng:79.545975},
+  {id:26,name:'Gold Supermarket GV Kadapa',town:'Kadapa',dist:'YSR',pin:'516001',region:'Rayalaseema',maps:'',lat:14.467086,lng:78.837149},
+  {id:27,name:'SR Supermarket Rayachoty',town:'Rayachoti',dist:'Annamayya',pin:'516269',region:'Rayalaseema',maps:'https://goo.gl/maps/21ipX8xLa1GSZPse9',lat:14.05729981,lng:78.74332378},
+  {id:28,name:'KKR Supermarket Buggaletipalle',town:'Kadapa',dist:'YSR',pin:'516003',region:'Rayalaseema',maps:'https://maps.app.goo.gl/3Dfe9Yi7R3bKSbzu7',lat:14.42435,lng:78.80387},
+  {id:29,name:'Sugreeva Supermarket Vempalli',town:'Vempalli',dist:'YSR',pin:'516329',region:'Rayalaseema',maps:'https://maps.app.goo.gl/BTiQVZs1ap4Y6TnC6',lat:14.36971,lng:78.43281},
+  {id:30,name:'SSPS Supermarket Pileru',town:'Pileru',dist:'Annamayya',pin:'517214',region:'Rayalaseema',maps:'https://maps.app.goo.gl/dTNsHesbGnjL2UMh8',lat:13.6516,lng:78.9453651},
+  {id:31,name:'Sri Laxmi Ganapathi Supermarket Kandhur',town:'Kandhur',dist:'Annamayya',pin:'517234',region:'Rayalaseema',maps:'https://maps.app.goo.gl/rYDQ7jougier4dLJ6',lat:13.55288,lng:78.7719751},
+  {id:32,name:'Sri Vasavi Supermarket Galizerugulla',town:'Bestavaripeta',dist:'Prakasham',pin:'523346',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/9Cjo1eSZAWZosS5L7',lat:15.3910898,lng:79.12892545},
+  {id:33,name:'Vasavi Supermarket Devanakonda',town:'Devanakonda',dist:'Kurnool',pin:'518465',region:'Rayalaseema',maps:'https://maps.app.goo.gl/kygx2trv8fgDJWRb8',lat:15.539361,lng:77.547512},
+  {id:34,name:'Shobha Enterprises Nellore',town:'Nellore',dist:'SPS Nellore',pin:'524003',region:'Coastal Andhra',maps:'https://goo.gl/maps/BWh8TqN22BGD76jo9',lat:14.41234052,lng:79.96731922},
+  {id:35,name:'Ganesh Super Market Kavali',town:'Kavali',dist:'SPS Nellore',pin:'524201',region:'Coastal Andhra',maps:'https://goo.gl/maps/jeZrE16j4PnqBBhDA',lat:14.91873296,lng:79.99682746},
+  {id:36,name:'KR Mart Tirupati',town:'Tirupati',dist:'Tirupati',pin:'517501',region:'Rayalaseema',maps:'https://goo.gl/maps/gGnLvXfeidA7nS7X7',lat:13.6414422,lng:79.43499795},
+  {id:37,name:'Gold Supermarket Angadi Veedhi Kadapa',town:'Kadapa',dist:'YSR',pin:'516004',region:'Rayalaseema',maps:'https://maps.app.goo.gl/zTcPqxwkc7WnDVou9',lat:14.450088,lng:78.823303},
+  {id:38,name:'Gold Supermarket ITI Circle Kadapa',town:'Kadapa',dist:'YSR',pin:'516003',region:'Rayalaseema',maps:'https://maps.app.goo.gl/uQzd6hvn18bdgg7T6',lat:14.46813957,lng:78.81536175},
+  {id:39,name:'Gold Supermarket NGO Colony Kadapa',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://maps.app.goo.gl/RLDsbaZEATAvPyn16',lat:14.47028439,lng:78.83581529},
+  {id:40,name:'Gold Supermarket Saipeta Kadapa',town:'Kadapa',dist:'YSR',pin:'516003',region:'Rayalaseema',maps:'https://maps.app.goo.gl/3nQtWSUr4nxsaEux9',lat:14.49542938,lng:78.81532735},
+  {id:41,name:'Gold Supermarket BKS ATP',town:'Anantapur',dist:'Anantapur',pin:'515701',region:'Rayalaseema',maps:'',lat:14.688355,lng:77.628636},
+  {id:42,name:'Siva Supermarket Rajampet',town:'Rajampet',dist:'Annamayya',pin:'516115',region:'Rayalaseema',maps:'https://maps.app.goo.gl/3yFwvmg1sJLUPK299',lat:14.18651201,lng:79.16781273},
+  {id:43,name:'Sri Padmavathi Venkateshwara Supermarket Nadavaluru',town:'Nadavaluru',dist:'Tirupati',pin:'517561',region:'Rayalaseema',maps:'https://maps.app.goo.gl/3Pv9mQccooGmaFxW9',lat:13.55230989,lng:79.41787451},
+  {id:44,name:'Sri Kamakshi Supermarket Marrikuntapalle',town:'Marrikuntapalle',dist:'Annamayya',pin:'517237',region:'Rayalaseema',maps:'https://maps.app.goo.gl/h8hDfnf2HkfmRTP27',lat:13.6920111,lng:78.7938173},
+  {id:45,name:'Sri Lalitha Supermarket Talupula',town:'Talupula',dist:'Sri Sathya Sai',pin:'515581',region:'Rayalaseema',maps:'https://maps.app.goo.gl/rJCXyVQaKWsSrxjg6',lat:14.24187367,lng:78.25708457},
+  {id:46,name:'Adil Supermarket Porumamilla',town:'Porumamilla',dist:'YSR',pin:'516193',region:'Rayalaseema',maps:'https://goo.gl/maps/AnLXBo79pfDuBGbWA',lat:15.0067192,lng:78.9893893},
+  {id:47,name:'Vijetha Supermarket Varadaiahpalem',town:'Varadaiahpalem',dist:'Tirupati',pin:'517541',region:'Rayalaseema',maps:'https://goo.gl/maps/9vAjS5LFnJwjezWX9',lat:13.6004584,lng:79.9348495},
+  {id:48,name:'V Mart',town:'Kadapa',dist:'YSR',pin:'516004',region:'Rayalaseema',maps:'https://goo.gl/maps/sq3vco9pCNj7Nt216',lat:14.44091697,lng:78.85536288},
+  {id:49,name:'Bharath Supermarket Chinnamandem',town:'Chinnamandem',dist:'Annamayya',pin:'516214',region:'Rayalaseema',maps:'https://maps.app.goo.gl/938Lo8fH8UNpXUxc7',lat:13.941636,lng:78.6846527},
+  {id:50,name:'Khans Supermarket Mudivedu',town:'Mudivedu',dist:'Annamayya',pin:'517350',region:'Rayalaseema',maps:'https://goo.gl/maps/RG87A8m5CspGx6gp6',lat:13.7061563,lng:78.50884734},
+  {id:51,name:'Lakshmi Supermarket Kalyanadurgam',town:'Kalayanadurgam',dist:'Anantapur',pin:'515761',region:'Rayalaseema',maps:'https://maps.app.goo.gl/1Y1rao56BhqjWesJ7',lat:14.54808,lng:77.1087951},
+  {id:52,name:'Sri Raghunatha Supermarket Punganur',town:'Punganur',dist:'Annamayya',pin:'517247',region:'Rayalaseema',maps:'https://maps.app.goo.gl/LJxztBZUPs1rZT6v7',lat:13.37047618,lng:78.56799374},
+  {id:53,name:'CNR Supermarket Nellore',town:'Narukuru',dist:'SPS Nellore',pin:'524002',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/8vRpoBcyDF1Sbpxs5',lat:14.45125267,lng:80.06379046},
+  {id:54,name:'SMB Supermarket Chilamakur',town:'Chilamakur',dist:'YSR',pin:'516310',region:'Rayalaseema',maps:'https://maps.app.goo.gl/9MtiB2SxjXaVGRSM6',lat:14.6484658,lng:78.46747846},
+  {id:55,name:'Sandeep Agencies Thogaragunta',town:'Togarakunta',dist:'Sri Sathya Sai',pin:'515641',region:'Rayalaseema',maps:'https://maps.app.goo.gl/M9JrFyVvZtFcfSBr7',lat:14.4877623,lng:77.4577479},
+  {id:56,name:'Nirmala E Supermarket Gudur',town:'West Gudur',dist:'SPS Nellore',pin:'524101',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/UMQLMzeCGgKHaLnX6',lat:13.83106856,lng:78.78929651},
+  {id:57,name:'Gold Supermarket Podalakur Road Nellore',town:'Nellore',dist:'SPS Nellore',pin:'524004',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/CZ5pci5i175tXzyE6',lat:14.413851,lng:79.937308},
+  {id:58,name:'Sri Shiridi Sai',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://goo.gl/maps/oaQDTVhzaDrv47R68',lat:14.50009181,lng:78.79277099},
+  {id:59,name:'Ashta Lakshmi',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://goo.gl/maps/nj5e3dfoyJysbzKv9',lat:14.47054742,lng:78.82707827},
+  {id:60,name:'JK Supermarket Tirupati',town:'Tirupati',dist:'Tirupati',pin:'517501',region:'Rayalaseema',maps:'https://maps.app.goo.gl/RmXm6meHrpUWxmTD6',lat:13.642201,lng:79.4206575},
+  {id:61,name:'Vishnupriya Supermarket Anantapur',town:'Anantapur',dist:'Anantapur',pin:'515001',region:'Rayalaseema',maps:'https://goo.gl/maps/MrNPr4w4cpgCpUEB6',lat:14.698676,lng:77.5972188},
+  {id:62,name:'Gold Supermarket DC Kadapa',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://maps.app.goo.gl/UySmE1ScNUbCd7W79',lat:14.494996,lng:78.835696},
+  {id:63,name:'Gold Supermarket Prakash Nagar Kadapa',town:'Kadapa',dist:'YSR',pin:'516004',region:'Rayalaseema',maps:'https://maps.app.goo.gl/uQQ8jAHooDTu3PoW9',lat:14.4581636,lng:78.8325649},
+  {id:64,name:'S Mart Tirupati',town:'Tirupati',dist:'Tirupati',pin:'517501',region:'Rayalaseema',maps:'https://maps.app.goo.gl/UgLBkiWt58qMagsT9',lat:13.63608,lng:79.43209},
+  {id:65,name:'Sree Vari Supermarket Madanapalle',town:'Madanapalle',dist:'Annamayya',pin:'517325',region:'Rayalaseema',maps:'https://maps.app.goo.gl/GfrtuKkYPBodNZr36',lat:13.54486,lng:78.51285},
+  {id:66,name:'Goddemma Thalli Supermarket Tanakal',town:'Tanakal',dist:'Sri Sathya Sai',pin:'515571',region:'Rayalaseema',maps:'',lat:13.916851,lng:78.195535},
+  {id:67,name:'AK Supermarket',town:'Muddanur',dist:'YSR',pin:'516380',region:'Rayalaseema',maps:'https://goo.gl/maps/rTV9rARd3NL6eJvq5',lat:14.68823469,lng:78.39339115},
+  {id:68,name:'RK Supermarket Rayachoty',town:'Rayachoti',dist:'Annamayya',pin:'516269',region:'Rayalaseema',maps:'https://maps.app.goo.gl/uWZ3fHq7Gd95q3Nw7',lat:14.0588238,lng:78.7568633},
+  {id:70,name:'A1 Supermarket',town:'Bitragunta',dist:'SPS Nellore',pin:'524142',region:'Coastal Andhra',maps:'https://goo.gl/maps/GWvEXubkgPvJSQBPA',lat:14.76379168,lng:79.98920573},
+  {id:71,name:'Quality Departmental Stores',town:'Galiveedu',dist:'Annamayya',pin:'516267',region:'Rayalaseema',maps:'https://goo.gl/maps/MgEN41R2dh3NMDH26',lat:14.0211361,lng:78.5159956},
+  {id:72,name:'Lakshmi Venkateswara Supermarket Nandimandalam',town:'Nandimandalam',dist:'YSR',pin:'516218',region:'Rayalaseema',maps:'https://goo.gl/maps/9rq2arXAe8sHxiHH8',lat:14.40761003,lng:78.52559849},
+  {id:73,name:'Sri Aruna Fancy and General Stores',town:'Moolavaripalli',dist:'YSR',pin:'516362',region:'Rayalaseema',maps:'https://goo.gl/maps/XF5jg4ULgtvXj7Ru9',lat:14.7373764,lng:78.5927752},
+  {id:74,name:'Sri Swarna Kamakshi Supermarket Salipeta',town:'Eduru',dist:'SPS Nellore',pin:'524311',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/Yubo8yhLBS5UFWoz5',lat:14.38443778,lng:80.11829914},
+  {id:75,name:'Shiva Shakthi Supermarket Rayachoty',town:'Rayachoti',dist:'Annamayya',pin:'516269',region:'Rayalaseema',maps:'https://maps.app.goo.gl/KnD81BuXq9zizA729',lat:14.0433998,lng:78.7467575},
+  {id:76,name:'Jai Hanuman Supermarket Mulaguntapadu',town:'Singaraykonda',dist:'Prakasham',pin:'523101',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/qpDYD2G8Pn8naQZp7',lat:15.25419792,lng:80.02097635},
+  {id:77,name:'SLNS Super Mart Kuderu',town:'Kuderu',dist:'Anantapur',pin:'515711',region:'Rayalaseema',maps:'https://goo.gl/maps/s7GFZ1KDuXoDJfXp7',lat:14.73068006,lng:77.42376508},
+  {id:79,name:'Ananya Supermarket Yellatur',town:'Vellaturu',dist:'YSR',pin:'516216',region:'Rayalaseema',maps:'https://maps.app.goo.gl/xqQq4tmJEVPKkmVZ9',lat:14.45379965,lng:78.65961975},
+  {id:80,name:'Veerabhadra Supermarket Kadapa',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://goo.gl/maps/wFS1iriPvXQM18Pc6',lat:14.4612418,lng:78.8678374},
+  {id:81,name:'Sai Krupa Supermarket Kadapa',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://goo.gl/maps/whr4YBmbVfChx18a9',lat:14.4555857,lng:78.8100608},
+  {id:82,name:'Veerabhadra Supermarket Galiveedu',town:'NP Kunta',dist:'Sri Sathya Sai',pin:'516267',region:'Rayalaseema',maps:'https://goo.gl/maps/Ggxj8tQH3LcRaLncA',lat:14.022054,lng:78.508254},
+  {id:83,name:'Ravi and Sons Supermarket Chowdepalli',town:'Chowdepalli',dist:'Chittoor',pin:'517257',region:'Rayalaseema',maps:'',lat:13.43331,lng:78.687742},
+  {id:84,name:'Gold Supermarket Tapovanam ATP',town:'Anantapur',dist:'Anantapur',pin:'515004',region:'Rayalaseema',maps:'https://maps.app.goo.gl/vCQ7Rp179LnMABDw9',lat:14.69746,lng:77.584619},
+  {id:85,name:'Gold Supermarket Pangal Road ATP',town:'Anantapur',dist:'Anantapur',pin:'515001',region:'Rayalaseema',maps:'https://maps.app.goo.gl/pxzedpoPtpXa2qwQ6',lat:14.637217,lng:77.621841},
+  {id:86,name:'G K Mart Pulivendula',town:'Pulivendula',dist:'YSR',pin:'516390',region:'Rayalaseema',maps:'https://goo.gl/maps/DDWphJ4cWR3wBpPs8',lat:14.43352573,lng:78.23157484},
+  {id:87,name:'Gold Supermarket Padarupalli Nellore',town:'Nellore',dist:'SPS Nellore',pin:'524004',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/G1rHxusLUd2GmsMMA',lat:14.398432,lng:79.966036},
+  {id:88,name:'Gold Supermarket Ganesha Nagar ATP',town:'Anantapur',dist:'Anantapur',pin:'515004',region:'Rayalaseema',maps:'https://maps.app.goo.gl/fT7VWwRJr2UnDtSh6',lat:14.68382925,lng:77.57204399},
+  {id:89,name:'Gold Supermarket Venugopal Nagar ATP',town:'Anantapur',dist:'Anantapur',pin:'515005',region:'Rayalaseema',maps:'https://maps.app.goo.gl/8VJJ76QHSjaQtiKW8',lat:14.68515582,lng:77.60563675},
+  {id:90,name:'Gold Supermarket Navodaya Colony ATP',town:'Anantapur',dist:'Anantapur',pin:'515001',region:'Rayalaseema',maps:'https://maps.app.goo.gl/L4KBeUSCn9QGaGAk8',lat:14.66066926,lng:77.60649466},
+  {id:91,name:'Sri Gowri Shankar Supermarket Atmakur',town:'Atmakur',dist:'Nandyal',pin:'518422',region:'Rayalaseema',maps:'https://maps.app.goo.gl/Y2W5WTCmMoanRA7p9',lat:15.8786515,lng:78.5843755},
+  {id:92,name:'Sri Ganesha Stores Vajrakarur',town:'Vajrakarur',dist:'Anantapur',pin:'515832',region:'Rayalaseema',maps:'https://maps.app.goo.gl/2ShZyoBxJMKDU3Nj6',lat:15.02593,lng:77.38432},
+  {id:93,name:'Sri Venkataramana Supermarket Ulavapadu',town:'Ulavapadu',dist:'SPS Nellore',pin:'523292',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/Hi7VMJpoh8x6UC72A',lat:15.185406,lng:80.007592},
+  {id:94,name:'Vinutana Supermarket Bestawaripeta',town:'Bestavaripeta',dist:'Prakasham',pin:'523334',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/EpJegnrgiDMqreXy5',lat:15.5411835,lng:79.0992477},
+  {id:95,name:'A1 Alfaz Supermarket Gurramkonda',town:'Gurramkonda',dist:'Annamayya',pin:'517297',region:'Rayalaseema',maps:'https://maps.app.goo.gl/Gr48cakDJeoikbAn6',lat:13.781468,lng:78.5873463},
+  {id:97,name:'Sri Lakshmi Supermarket Nellore',town:'Gudluru',dist:'SPS Nellore',pin:'523281',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/gxqVekVyEcg2qPao6',lat:15.0725165,lng:79.90128853},
+  {id:98,name:'City Supermarket Markapur',town:'Markapuram',dist:'Prakasham',pin:'523316',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/TvSW5ydjczp3nREs5',lat:15.73979752,lng:79.26807149},
+  {id:99,name:'Gold Supermarket KR Palli Chittoor',town:'Chittoor',dist:'Chittoor',pin:'517001',region:'Rayalaseema',maps:'https://maps.app.goo.gl/mXp97EaEqVpHhbVo8',lat:13.596672,lng:79.410469},
+  {id:100,name:'Gold Supermarket KT Road Tirupati',town:'Tirupati',dist:'Tirupati',pin:'517507',region:'Rayalaseema',maps:'https://maps.app.goo.gl/NxG3DtUsxoVNuavS9',lat:13.644076,lng:79.418881},
+  {id:101,name:'SLV Mart Penukonda',town:'Penukonda',dist:'Sri Sathya Sai',pin:'515110',region:'Rayalaseema',maps:'https://goo.gl/maps/Yi5rVZhsXgBFWXTQ8',lat:14.09023611,lng:77.5962086},
+  {id:102,name:'Akhil Manikanta Agency Kanaganapalli',town:'Kanaganapalle',dist:'Sri Sathya Sai',pin:'515641',region:'Rayalaseema',maps:'https://maps.app.goo.gl/qr2igbDe2TdyyDVV6',lat:14.4468625,lng:77.5256719},
+  {id:103,name:'Manoj Supermarket Mydukur',town:'Mydukur',dist:'YSR',pin:'516172',region:'Rayalaseema',maps:'https://maps.app.goo.gl/MX7iHJ7ScCP6N6pQA',lat:14.7274806,lng:78.7320958},
+  {id:104,name:'AMR Supermarket Nimmanapalle',town:'Nimmanapalle',dist:'Annamayya',pin:'517001',region:'Rayalaseema',maps:'https://goo.gl/maps/QU3B1QCcK9nvnu798',lat:13.5699992,lng:78.6706407},
+  {id:105,name:'AA Supermarket Rayachoty',town:'Rayachoti',dist:'Annamayya',pin:'516269',region:'Rayalaseema',maps:'https://maps.app.goo.gl/27DiDfD74qTwjKjR6',lat:14.05619072,lng:78.75160476},
+  {id:106,name:'Sri Padmavathi Supermarket',town:'Kadapa',dist:'YSR',pin:'516001',region:'Rayalaseema',maps:'https://goo.gl/maps/GRTSQbsgEfU8aJ1G8',lat:14.47665179,lng:78.86027912},
+  {id:107,name:'Tanvika Supermarket Velgodu',town:'Velugodu',dist:'Nandyal',pin:'518533',region:'Rayalaseema',maps:'https://goo.gl/maps/mksTX2pp4fxxpbRr8',lat:15.72012964,lng:78.56627548},
+  {id:108,name:'Nandhini Supermarket West Gudur',town:'West Gudur',dist:'SPS Nellore',pin:'524101',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/i4TyXihdjQDNcqzm7',lat:14.14444,lng:79.84041},
+  {id:109,name:'Lotus Supermarket Gooty',town:'Goothy',dist:'Anantapur',pin:'515401',region:'Rayalaseema',maps:'https://maps.app.goo.gl/ayDmNHTUaTwtRwvTA',lat:15.11146585,lng:77.63687957},
+  {id:110,name:'Gruha Lakshmi Supermarket Rayachoty',town:'Rayachoti',dist:'Annamayya',pin:'516269',region:'Rayalaseema',maps:'https://maps.app.goo.gl/1JTffxNVqYuYLckH6',lat:14.0558383,lng:78.7447824},
+  {id:111,name:'Sri Gurudatha Supermarket Guvvalacheruvu',town:'Guvvalacheruvu',dist:'Annamayya',pin:'516504',region:'Rayalaseema',maps:'https://goo.gl/maps/73jeLwTbRKzpDTq58',lat:14.29374062,lng:78.75194015},
+  {id:112,name:'A To Z Supermarket Rajampet',town:'Rajampet',dist:'Annamayya',pin:'516115',region:'Rayalaseema',maps:'https://maps.app.goo.gl/5YMAKsyPXeNGTMSDA',lat:14.1906547,lng:79.1551685},
+  {id:113,name:'Bismilla Supermarket Nambulapulakunta',town:'Nambulapulakunta',dist:'Sri Sathya Sai',pin:'515521',region:'Rayalaseema',maps:'https://maps.app.goo.gl/Zg91frwzq7tGVCnH9',lat:14.0566613,lng:78.41225195},
+  {id:114,name:'Sri Hari Supermarket Rajampet',town:'Rajampet',dist:'Annamayya',pin:'516115',region:'Rayalaseema',maps:'https://maps.app.goo.gl/dzhYMRtWEJqW14u96',lat:14.20445,lng:79.14786},
+  {id:115,name:'Gold Supermarket RC Road Tirupati',town:'Tirupati',dist:'Tirupati',pin:'517507',region:'Rayalaseema',maps:'https://maps.app.goo.gl/2nNV47QFn8XhVJeu5',lat:13.596244,lng:79.410546},
+  {id:116,name:'Shiva Lila Supermarket Holagunda',town:'Holagunda',dist:'Kurnool',pin:'518346',region:'Rayalaseema',maps:'https://goo.gl/maps/nDA2ST13XcdFVNYa6',lat:15.4852495,lng:77.04798938},
+  {id:117,name:'PS Super Mart Penagaluru',town:'Penagaluru',dist:'Annamayya',pin:'516127',region:'Rayalaseema',maps:'https://goo.gl/maps/gYC5bXybifFJTmY78',lat:14.30108757,lng:79.26714977},
+  {id:118,name:'Sree Bhavani Supermarket Kosigi',town:'Kosigi',dist:'Kurnool',pin:'518313',region:'Rayalaseema',maps:'https://maps.app.goo.gl/7PcjNbtKbptM9XeVA',lat:15.8574657,lng:77.2335069},
+  {id:119,name:'Lakshmi Nilayam Mini Mart Srinivasapuram',town:'Srinivasapuram',dist:'Annamayya',pin:'516107',region:'Rayalaseema',maps:'https://goo.gl/maps/fFhPD5cWuj2rf9aaA',lat:14.16098693,lng:79.18926421},
+  {id:120,name:'Sri Venkateswara',town:'Lakkireddipalli',dist:'Annamayya',pin:'516257',region:'Rayalaseema',maps:'https://goo.gl/maps/k4qsK5S5L65zgE5p6',lat:14.18339456,lng:78.69836383},
+  {id:121,name:'Sri Balaji Supermarket Kondapuram',town:'Kondapuram',dist:'YSR',pin:'516444',region:'Rayalaseema',maps:'https://maps.app.goo.gl/FkeHMunPvMqSMKcb7',lat:14.769658,lng:78.195765},
+  {id:122,name:'MV Supermarket Sundipenta',town:'Srisailam',dist:'Nandyal',pin:'518102',region:'Rayalaseema',maps:'https://maps.app.goo.gl/2BCwDVNrBhftZRRk9',lat:16.073958,lng:78.912445},
+  {id:123,name:'MG Star Mart Veeraballi',town:'Veeraballi',dist:'Annamayya',pin:'516268',region:'Rayalaseema',maps:'https://goo.gl/maps/xvJi3ZCoLQSzY7U8A',lat:14.1584703,lng:78.8583237},
+  {id:124,name:'Golden Supermarket Tadipatri',town:'Tadipatri',dist:'Anantapur',pin:'515411',region:'Rayalaseema',maps:'https://maps.app.goo.gl/o1qyYU1ULQ9b3FGZ9',lat:14.90885,lng:77.9980751},
+  {id:125,name:'Guru Supermarket T Sundupalli',town:'T. Sundupalle',dist:'Annamayya',pin:'516129',region:'Rayalaseema',maps:'https://goo.gl/maps/dCKRS7p4fJFPxvCb7',lat:13.9818186,lng:78.9188913},
+  {id:126,name:'Friends Supermarket Gorantla',town:'Gorantla',dist:'Sri Sathya Sai',pin:'515231',region:'Rayalaseema',maps:'https://goo.gl/maps/udnT77X5brwJSEYr5',lat:14.0588054,lng:78.754921},
+  {id:127,name:'Sankar S Mart Vempalli',town:'Vempalli',dist:'YSR',pin:'516329',region:'Rayalaseema',maps:'https://maps.app.goo.gl/myoL2uLM3FVVwCc28',lat:14.3649062,lng:78.4479446},
+  {id:128,name:'Sai Sreenivasa Supermarket Nellore',town:'Nellore',dist:'SPS Nellore',pin:'524004',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/T2r1JYYGDM9x64J86',lat:14.4229692,lng:79.9573871},
+  {id:129,name:'S Mart Thimmampalli',town:'Thimmampalli',dist:'Anantapur',pin:'515465',region:'Rayalaseema',maps:'https://maps.app.goo.gl/oL1x4L6ExaarMaSh9',lat:14.6287,lng:78.00471},
+  {id:130,name:'Deepthi Supermarket Koilakuntla',town:'Koilakuntla',dist:'Nandyal',pin:'518134',region:'Rayalaseema',maps:'https://goo.gl/maps/5jDkWzBem6mM87rM9',lat:15.2287836,lng:78.3149259},
+  {id:131,name:'Gold Supermarket Gandhi Nagar Nellore',town:'Nellore',dist:'SPS Nellore',pin:'524004',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/qmLohjPrR26tFpNW7',lat:14.413717,lng:79.948251},
+  {id:132,name:'Sai Supermarket T Sundupalli',town:'T. Sundupalle',dist:'Annamayya',pin:'516130',region:'Rayalaseema',maps:'https://maps.app.goo.gl/VogesTdFZfRqcZgX6',lat:13.9820388,lng:78.91068048},
+  {id:133,name:'M S Super Mart Chitvel',town:'Chitvel',dist:'Annamayya',pin:'516104',region:'Rayalaseema',maps:'https://maps.app.goo.gl/qevmYXy8VuWADfBLA',lat:14.17168,lng:79.33135},
+  {id:134,name:'Pushpa Supermarket Manubolu',town:'Manubolu',dist:'SPS Nellore',pin:'524405',region:'Coastal Andhra',maps:'https://goo.gl/maps/1cEemBrVsaLcRSGm9',lat:14.20925295,lng:79.8743999},
+  {id:135,name:'Grand Mart Palamaner',town:'Palamaner',dist:'Chittoor',pin:'517408',region:'Rayalaseema',maps:'https://goo.gl/maps/9Mk6D8mVBCHzRiz66',lat:13.1939118,lng:78.7439655},
+  {id:136,name:'Hema Sri Supermarket Ramapuram',town:'Ramapuram',dist:'Annamayya',pin:'516504',region:'Rayalaseema',maps:'https://goo.gl/maps/sfheosbzdph7F9Gj7',lat:14.2139829,lng:78.7507389},
+  {id:137,name:'Naveena Supermarket Udayagiri',town:'Udayagiri',dist:'SPS Nellore',pin:'524230',region:'Coastal Andhra',maps:'https://goo.gl/maps/5wrbCgsAAZNzqjje6',lat:14.8788331,lng:79.30328071},
+  {id:138,name:'Sri Kamakshi Supermarket Nellore',town:'Northrajupalem',dist:'SPS Nellore',pin:'524366',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/hQsLqqxa6jWeyK5K6',lat:14.55392801,lng:79.98972853},
+  {id:139,name:'Sana Supermarket',town:'Nossam',dist:'Nandyal',pin:'518145',region:'Rayalaseema',maps:'https://goo.gl/maps/X6kUzJ4KUwk7Weyk7',lat:14.98891179,lng:78.39129551},
+  {id:140,name:'Reddaiah Supermarket Badvel',town:'Badvel',dist:'YSR',pin:'516227',region:'Rayalaseema',maps:'https://maps.app.goo.gl/2nqf9ADXWT2ZFsze8',lat:14.73209802,lng:79.05993403},
+  {id:141,name:'Laxmi Venkateswara Supermarket Porumamilla',town:'Porumamilla',dist:'YSR',pin:'516193',region:'Rayalaseema',maps:'https://maps.app.goo.gl/YVM2k57fA7TNfxnT9',lat:14.996689,lng:78.990503},
+  {id:142,name:'Sri Sai Bhavya Supermarket Kambadur',town:'Kambadur',dist:'Anantapur',pin:'515765',region:'Rayalaseema',maps:'https://maps.app.goo.gl/9jRquv6GEhyfw7kW9',lat:14.3426384,lng:77.226265},
+  {id:143,name:'Venkata Padmaja',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://goo.gl/maps/3prYuWTCQjYnKWLT6',lat:14.46027381,lng:78.82631808},
+  {id:145,name:'Ahobila Narasimha Swami Agency Kadapa',town:'Kadapa',dist:'YSR',pin:'516003',region:'Rayalaseema',maps:'https://maps.app.goo.gl/nD9H1QUnfir11P4G6',lat:14.4804263,lng:78.7669518},
+  {id:146,name:'Family Supermarket',town:'Somandepally',dist:'Sri Sathya Sai',pin:'515122',region:'Rayalaseema',maps:'https://goo.gl/maps/6gkje2i5rYNXEYoJ6',lat:14.01220702,lng:77.59985117},
+  {id:147,name:'J S Mart Kamalapuram',town:'Kamalapuram',dist:'YSR',pin:'516289',region:'Rayalaseema',maps:'https://maps.app.goo.gl/icPKiyUHL17ecjPM6',lat:14.594435,lng:78.667236},
+  {id:148,name:'Vijay Krishna V Mart Tirupati',town:'Tirupati',dist:'Tirupati',pin:'517507',region:'Rayalaseema',maps:'https://goo.gl/maps/Vx9hfD8e3jM4sTEp6',lat:13.6105199,lng:79.4311042},
+  {id:149,name:'PMR Supermarket Pullampeta',town:'Pullampeta',dist:'Annamayya',pin:'516107',region:'Rayalaseema',maps:'https://maps.app.goo.gl/CG5Wvkkt7q5gwAot9',lat:14.12288167,lng:79.20902145},
+  {id:150,name:'Chavva Nithish Supermarket Simhadripuram',town:'Simhadripuram',dist:'YSR',pin:'516454',region:'Rayalaseema',maps:'https://maps.app.goo.gl/W4Jt3Y1hNWtQbWXj8',lat:14.62983783,lng:78.12769699},
+  {id:151,name:'MSR Supermarket',town:'Yerraguntla',dist:'YSR',pin:'516309',region:'Rayalaseema',maps:'https://goo.gl/maps/fZkEsn1SZRzAePrMA',lat:14.63795348,lng:78.54021303},
+  {id:152,name:'Gold Supermarket CK Dinne Kadapa',town:'Kadapa',dist:'YSR',pin:'516003',region:'Rayalaseema',maps:'https://maps.app.goo.gl/8TftMGoT2riZ4NBT9',lat:14.43395451,lng:78.78819944},
+  {id:153,name:'KNR Super Mart Atmakur Nellore',town:'Atmakur',dist:'SPS Nellore',pin:'524322',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/NcVp7bExnDEgAxTLA',lat:14.61861,lng:79.6211551},
+  {id:154,name:'ANR Maart V Kota',town:'Vennkatagirikota',dist:'Chittoor',pin:'517424',region:'Rayalaseema',maps:'https://maps.app.goo.gl/s9k7rLUsoC3itQck7',lat:12.99964839,lng:78.4781626},
+  {id:155,name:'Gold Supermarket BV Nagar Nellore',town:'Nellore',dist:'SPS Nellore',pin:'524004',region:'Coastal Andhra',maps:'https://maps.app.goo.gl/iLuZ5Lon1sLDneWw5',lat:14.415349,lng:79.966375},
+  {id:156,name:'Sri Hari',town:'Kadapa',dist:'YSR',pin:'516002',region:'Rayalaseema',maps:'https://goo.gl/maps/hdMNGvS57RvKAciZ7',lat:14.47228073,lng:78.84226272},
+];
+
+/* ── Maps helpers ───────────────────────────────── */
+const MAPS_BASE = 'https://www.google.com/maps/search/superk+supermarket+near+me/@12.8903811,77.6421572,3112m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI2MDQxMy4wIKXMDSoASAFQAw%3D%3D';
+
+function embedUrl(q) {
+  return 'https://maps.google.com/maps?q=' + encodeURIComponent(q) + '&output=embed&hl=en&z=11';
+}
+
+function updateLocatorMap(query) {
+  const iframe = document.getElementById('locator-iframe');
+  const loader = document.getElementById('map-loading');
+  if (!iframe) return;
+  if (loader) loader.style.display = 'flex';
+  iframe.src = embedUrl(query);
+  iframe.onload = () => { if (loader) loader.style.display = 'none'; };
+}
+
+function openInMaps(city) {
+  const url = city
+    ? 'https://www.google.com/maps/search/superk+supermarket+' + encodeURIComponent(city)
+    : MAPS_BASE;
+  window.open(url, '_blank', 'noopener');
+}
+
+/* ── Store list render ──────────────────────────── */
+function renderStoreGrid(list) {
+  const grid  = document.getElementById('store-grid');
+  const badge = document.getElementById('store-count-badge');
+  if (!grid) return;
+  if (badge) badge.textContent = list.length + ' Store' + (list.length !== 1 ? 's' : '');
+  if (!list.length) {
+    grid.innerHTML = '<div class="store-no-results">We are adding branches near you very soon! Try searching for another nearby city or area.</div>';
+    return;
+  }
+  const mapSvg = `<svg viewBox="0 0 16 16" width="13" height="13" fill="none" style="vertical-align:middle;margin-right:4px;"><rect x="1" y="2" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M1 6h14M6 2v4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="11" cy="10" r="1.5" stroke="currentColor" stroke-width="1.2"/></svg>`;
+  const pinSvg = `<svg viewBox="0 0 16 16" width="12" height="12" fill="none" style="vertical-align:middle;margin-right:4px;"><path d="M8 1.5C5.5 1.5 3.5 3.5 3.5 6c0 4 4.5 8.5 4.5 8.5S12.5 10 12.5 6c0-2.5-2-4.5-4.5-4.5zm0 6a1.5 1.5 0 110-3 1.5 1.5 0 010 3z" fill="currentColor"/></svg>`;
+  grid.innerHTML = list.map(s => {
+    const dir = s.maps
+      ? `<a href="${s.maps}" target="_blank" rel="noopener" class="sci-btn primary">${mapSvg}Directions</a>`
+      : `<a href="https://www.google.com/maps?q=${s.lat},${s.lng}" target="_blank" rel="noopener" class="sci-btn primary">${mapSvg}Directions</a>`;
+    const mapBtn = `<button class="sci-btn outline" onclick="focusStoreOnMap(${s.lat},${s.lng},'${s.name.replace(/'/g,"\\'")}')"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" style="vertical-align:middle;margin-right:4px;"><path d="M8 1.5C5.5 1.5 3.5 3.5 3.5 6c0 4 4.5 8.5 4.5 8.5S12.5 10 12.5 6c0-2.5-2-4.5-4.5-4.5zm0 6a1.5 1.5 0 110-3 1.5 1.5 0 010 3z" fill="currentColor"/></svg>On Map</button>`;
+    return `<div class="store-card-item" id="sc-${s.id}">
+      <div class="sci-name">${s.name}</div>
+      <div class="sci-meta">
+        <span class="sci-chip red">${pinSvg}${s.town || s.dist}</span>
+        <span class="sci-chip">${s.dist}</span>
+        <span class="sci-chip">${s.pin}</span>
+      </div>
+      <div class="sci-actions">${dir}${mapBtn}</div>
+    </div>`;
+  }).join('');
+}
+
+/* Focus the iframe on a specific store */
+function focusStoreOnMap(lat, lng, name) {
+  const iframe = document.getElementById('locator-iframe');
+  const loader = document.getElementById('map-loading');
+  if (!iframe) return;
+  if (loader) loader.style.display = 'flex';
+  iframe.src = `https://maps.google.com/maps?q=${encodeURIComponent(name)}&ll=${lat},${lng}&z=15&output=embed&hl=en`;
+  iframe.onload = () => { if (loader) loader.style.display = 'none'; };
+  iframe.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+/* Filter stores by query string */
+function filterAndRender(q) {
+  if (!q) { renderStoreGrid(STORES); return; }
+  const lq = q.toLowerCase();
+  const res = STORES.filter(s =>
+    s.name.toLowerCase().includes(lq) ||
+    s.town.toLowerCase().includes(lq) ||
+    s.dist.toLowerCase().includes(lq) ||
+    s.pin.includes(lq) ||
+    s.region.toLowerCase().includes(lq)
+  );
+  renderStoreGrid(res);
+  /* update map to first result */
+  if (res.length) updateLocatorMap(res[0].name + ' ' + res[0].town + ' andhra pradesh');
+}
+
+/* ── Popup ──────────────────────────────────────── */
+function openMapsFromPopup() {
+  const city = (document.getElementById('popup-city').value || '').trim();
+  closePopup();
+  const section = document.getElementById('store-locator');
+  if (section) setTimeout(() => section.scrollIntoView({ behavior: 'smooth', block: 'start' }), 340);
+  if (city) {
+    setTimeout(() => {
+      document.getElementById('locator-city').value = city;
+      filterAndRender(city);
+    }, 400);
+  }
+}
+
+function openMapsNewTab() {
+  const city = (document.getElementById('popup-city').value || '').trim();
+  openInMaps(city);
+  closePopup();
+}
+
+function closePopup() {
+  const overlay = document.getElementById('store-popup-overlay');
+  if (!overlay) return;
+  overlay.classList.add('hide');
+  setTimeout(() => { if (overlay.parentNode) overlay.parentNode.removeChild(overlay); }, 320);
+}
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  const inp = document.getElementById('popup-city');
+  if (inp) inp.addEventListener('keydown', e => { if (e.key === 'Enter') openMapsFromPopup(); });
+});
+
+/* ── Store Locator section ──────────────────────── */
+function openMapsWithCity() {
+  const city = (document.getElementById('locator-city').value || '').trim();
+  filterAndRender(city);
+}
+
+function locateUserMaps() {
+  const btns = document.querySelectorAll('.btn-use-location');
+  btns.forEach(b => { b.innerHTML = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" style="vertical-align:middle;margin-right:5px;animation:spin .8s linear infinite"><circle cx="10" cy="10" r="7" stroke="white" stroke-width="2" stroke-dasharray="22 10"/></svg>Detecting…'; b.disabled = true; });
+  if (!navigator.geolocation) {
+    btns.forEach(b => { b.innerHTML = '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:5px;"><circle cx="10" cy="10" r="3" fill="white"/><circle cx="10" cy="10" r="7" stroke="white" stroke-width="1.5" stroke-dasharray="3 2"/><line x1="10" y1="1" x2="10" y2="4" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="16" x2="10" y2="19" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="10" x2="4" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="16" y1="10" x2="19" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>Use My Current Location'; b.disabled = false; });
+    renderStoreGrid(STORES);
+    return;
+  }
+  navigator.geolocation.getCurrentPosition(pos => {
+    const { latitude: lat, longitude: lng } = pos.coords;
+    /* Sort stores by distance from user */
+    const sorted = [...STORES].sort((a, b) =>
+      Math.hypot(a.lat - lat, a.lng - lng) - Math.hypot(b.lat - lat, b.lng - lng)
+    );
+    renderStoreGrid(sorted);
+    /* Centre map on nearest store */
+    const nearest = sorted[0];
+    const iframe  = document.getElementById('locator-iframe');
+    const loader  = document.getElementById('map-loading');
+    if (iframe) {
+      if (loader) loader.style.display = 'flex';
+      iframe.src = `https://maps.google.com/maps?q=${encodeURIComponent(nearest.name)}&ll=${nearest.lat},${nearest.lng}&z=14&output=embed&hl=en`;
+      iframe.onload = () => { if (loader) loader.style.display = 'none'; };
+    }
+    btns.forEach(b => { b.innerHTML = '✓ Nearest stores shown!'; });
+    setTimeout(() => btns.forEach(b => { b.innerHTML = '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:5px;"><circle cx="10" cy="10" r="3" fill="white"/><circle cx="10" cy="10" r="7" stroke="white" stroke-width="1.5" stroke-dasharray="3 2"/><line x1="10" y1="1" x2="10" y2="4" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="16" x2="10" y2="19" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="10" x2="4" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="16" y1="10" x2="19" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>Use My Current Location'; b.disabled = false; }), 3000);
+  }, () => {
+    btns.forEach(b => { b.innerHTML = '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" style="vertical-align:middle;margin-right:5px;"><circle cx="10" cy="10" r="3" fill="white"/><circle cx="10" cy="10" r="7" stroke="white" stroke-width="1.5" stroke-dasharray="3 2"/><line x1="10" y1="1" x2="10" y2="4" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="16" x2="10" y2="19" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="10" x2="4" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/><line x1="16" y1="10" x2="19" y2="10" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>Use My Current Location'; b.disabled = false; });
+    alert('Location access denied. Please enter your city in the search box.');
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const lc = document.getElementById('locator-city');
+  if (lc) {
+    lc.addEventListener('keydown', e => { if (e.key === 'Enter') openMapsWithCity(); });
+    lc.addEventListener('input',   e => filterAndRender(e.target.value.trim()));
+  }
+  renderStoreGrid(STORES); /* initial render */
+});
+
+/* ── Location section search ────────────────────── */
+function locSearchCity() {
+  const val = (document.getElementById('loc-city-input').value || '').trim();
+  openInMaps(val || '');
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const lci = document.getElementById('loc-city-input');
+  if (lci) lci.addEventListener('keydown', e => { if (e.key === 'Enter') locSearchCity(); });
+});
+
+/* ── Horizontal Scroll Helpers ──────────────────── */
+function scrollRow(id, dir) {
+  const el = document.getElementById(id);
+  if (el) el.scrollBy({ left: dir * 220, behavior: 'smooth' });
+}
+
+/* ── Hero Carousel ──────────────────────────────── */
+let hIdx = 0;
+const slides = document.querySelectorAll('.hero-slide');
+const dots   = document.querySelectorAll('.hero-dot');
+
+function goTo(n) {
+  slides[hIdx].classList.remove('active');
+  dots[hIdx].classList.remove('active');
+  hIdx = (n + slides.length) % slides.length;
+  slides[hIdx].classList.add('active');
+  dots[hIdx].classList.add('active');
+}
+
+document.getElementById('hero-prev').addEventListener('click', () => goTo(hIdx-1));
+document.getElementById('hero-next').addEventListener('click', () => goTo(hIdx+1));
+dots.forEach(d => d.addEventListener('click', () => goTo(+d.dataset.slide)));
+
+let auto = setInterval(() => goTo(hIdx+1), 3500);
+const car = document.querySelector('.hero-carousel');
+car.addEventListener('mouseenter', () => clearInterval(auto));
+car.addEventListener('mouseleave', () => { auto = setInterval(() => goTo(hIdx+1), 3500); });
+
+// Touch swipe on hero
+let touchX = 0;
+car.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, {passive:true});
+car.addEventListener('touchend',   e => { const dx = touchX - e.changedTouches[0].clientX; if (Math.abs(dx)>40) goTo(dx>0 ? hIdx+1 : hIdx-1); }, {passive:true});
+
+/* ── Mobile Menu ────────────────────────────────── */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+function closeMobileMenu() {
+  hamburger.classList.remove('open');
+  mobileMenu.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* ── Back to top ────────────────────────────────── */
+const btt = document.getElementById('back-to-top');
+window.addEventListener('scroll', () => btt.classList.toggle('visible', window.scrollY > 400));
+
+/* ── Active nav on scroll ───────────────────────── */
+const sections = document.querySelectorAll('section[id]');
+const navLinks  = document.querySelectorAll('.main-nav a');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(l => l.classList.remove('active'));
+      const link = document.querySelector(`.main-nav a[href="#${e.target.id}"]`);
+      if (link) link.classList.add('active');
+    }
+  });
+}, { rootMargin: '-30% 0px -60% 0px' });
+sections.forEach(s => obs.observe(s));
+</script>
+</body>
+</html>
